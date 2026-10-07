@@ -3,7 +3,6 @@
 # 📌 5.1 JUSTIFICATION FOR SCORE GIVEN
 
 
-
 # 📌 5.2 SELECTED DESIGN
 
 <img width="618" height="595" alt="image" src="https://github.com/user-attachments/assets/0ea2f921-759f-4710-9268-76467b0bf635" />
