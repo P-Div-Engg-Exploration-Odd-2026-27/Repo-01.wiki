@@ -199,5 +199,6 @@ TEAM-1 | Functions from User Perspective | Functions from Designer   perspective
 📌4.2 FUNCTION TREE
 
 
+<img width="1222" height="856" alt="image" src="https://github.com/user-attachments/assets/c1a846b4-1963-4161-84bb-e227ee45722a" />
 
 
