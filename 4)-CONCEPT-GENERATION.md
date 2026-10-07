@@ -216,6 +216,10 @@ TEAM-1 | Functions from User Perspective | Functions from Designer   perspective
 📌 MORPHOLOGICAL CHART
 
 
+<img width="1356" height="648" alt="image" src="https://github.com/user-attachments/assets/e71ea22c-870d-4ac4-a55f-42bfdad8a8d8" />
+
+
+
 
 
 
