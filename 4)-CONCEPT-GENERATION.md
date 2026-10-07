@@ -1,6 +1,5 @@
 📌 4.1 ESTABLISHING FUNCTIONS
 
-
 <html xmlns:v="urn:schemas-microsoft-com:vml"
 xmlns:o="urn:schemas-microsoft-com:office:office"
 xmlns:x="urn:schemas-microsoft-com:office:excel"
@@ -16,7 +15,6 @@ href="file:///C:/Users/Harsha/AppData/Local/Temp/msohtmlclip1/01/clip.htm">
 href="file:///C:/Users/Harsha/AppData/Local/Temp/msohtmlclip1/01/clip_filelist.xml">
 <style>
 <!--table
-
 	{mso-displayed-decimal-separator:"\.";
 	mso-displayed-thousand-separator:"\,";}
 @page
@@ -54,6 +52,17 @@ td
 	{background:white;
 	mso-pattern:black none;}
 .xl66
+	{font-size:10.0pt;
+	font-family:Arial, sans-serif;
+	mso-font-charset:0;
+	border-top:1.0pt solid black;
+	border-right:1.0pt solid black;
+	border-bottom:1.0pt solid black;
+	border-left:1.0pt solid #CCCCCC;
+	background:white;
+	mso-pattern:black none;
+	white-space:normal;}
+.xl67
 	{font-size:12.0pt;
 	font-weight:700;
 	font-family:Arial, sans-serif;
@@ -67,7 +76,7 @@ td
 	background:#E97132;
 	mso-pattern:black none;
 	white-space:normal;}
-.xl67
+.xl68
 	{font-size:12.0pt;
 	font-weight:700;
 	font-family:Arial, sans-serif;
@@ -81,7 +90,7 @@ td
 	background:#E97132;
 	mso-pattern:black none;
 	white-space:normal;}
-.xl68
+.xl69
 	{font-size:10.0pt;
 	font-family:Arial, sans-serif;
 	mso-font-charset:0;
@@ -93,7 +102,7 @@ td
 	background:#E97132;
 	mso-pattern:black none;
 	white-space:normal;}
-.xl69
+.xl70
 	{font-size:10.0pt;
 	font-family:Arial, sans-serif;
 	mso-font-charset:0;
@@ -106,7 +115,7 @@ td
 	background:#0F9ED5;
 	mso-pattern:black none;
 	white-space:normal;}
-.xl70
+.xl71
 	{font-size:10.0pt;
 	font-weight:700;
 	font-family:Arial, sans-serif;
@@ -120,7 +129,7 @@ td
 	background:#0F9ED5;
 	mso-pattern:black none;
 	white-space:normal;}
-.xl71
+.xl72
 	{font-size:10.0pt;
 	font-family:Arial, sans-serif;
 	mso-font-charset:0;
@@ -133,7 +142,7 @@ td
 	background:#92D050;
 	mso-pattern:black none;
 	white-space:normal;}
-.xl72
+.xl73
 	{font-size:10.0pt;
 	font-family:Arial, sans-serif;
 	mso-font-charset:0;
@@ -146,7 +155,7 @@ td
 	background:#92D050;
 	mso-pattern:black none;
 	white-space:normal;}
-.xl73
+.xl74
 	{font-size:10.0pt;
 	font-family:Arial, sans-serif;
 	mso-font-charset:0;
@@ -166,8 +175,9 @@ td
 <body link="#467886" vlink="#96607D">
 
 
+  |   |   |  
+-- | -- | -- | --
 Activity 1 |   |  
--- | -- | --
 TEAM-1 | Functions from User Perspective | Functions from Designer   perspective |  
 1 | Runs on battery | Interaction due to sensor |  
 2 | On Off switch | Movement of the bot   forward,backward and in 360 degree |  
@@ -188,6 +198,7 @@ TEAM-1 | Functions from User Perspective | Functions from Designer   perspective
 17 | incation when toy is started | Toy should have speed limit for   movemenet |  
 18 | detects a person | Toy should give feedback after   its command |  
 19 | respond a person | runs on battery |  
+  |   |   |  
 
 
 
@@ -196,9 +207,15 @@ TEAM-1 | Functions from User Perspective | Functions from Designer   perspective
 </html>
 
 
+
 📌4.2 FUNCTION TREE
 
+<img width="888" height="508" alt="image" src="https://github.com/user-attachments/assets/6c28df78-645f-4687-840a-1c64c911a7b3" />
 
-<img width="1222" height="856" alt="image" src="https://github.com/user-attachments/assets/c1a846b4-1963-4161-84bb-e227ee45722a" />
+
+📌 MORPHOLOGICAL CHART
+
+
+
 
 
