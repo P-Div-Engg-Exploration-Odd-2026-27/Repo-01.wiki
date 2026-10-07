@@ -48,13 +48,52 @@ td
 	mso-protection:locked visible;
 	white-space:nowrap;
 	mso-rotate:0;}
-.xl65
+.xl63
 	{font-size:10.0pt;
 	font-family:Arial, sans-serif;
 	mso-font-charset:0;
 	border:1.0pt solid #CCCCCC;
 	white-space:normal;}
+.xl64
+	{font-size:10.0pt;
+	font-family:Arial, sans-serif;
+	mso-font-charset:0;
+	border-top:1.0pt solid #CCCCCC;
+	border-right:1.0pt solid black;
+	border-bottom:1.0pt solid #CCCCCC;
+	border-left:1.0pt solid #CCCCCC;
+	background:white;
+	mso-pattern:black none;
+	white-space:normal;}
+.xl65
+	{color:#4285F4;
+	font-size:12.0pt;
+	font-weight:700;
+	font-family:Calibri, sans-serif;
+	mso-font-charset:0;
+	text-align:center;
+	border-top:1.0pt solid #CCCCCC;
+	border-right:1.0pt solid black;
+	border-bottom:1.0pt solid black;
+	border-left:1.0pt solid #CCCCCC;
+	background:#FFF2CC;
+	mso-pattern:black none;
+	white-space:normal;}
 .xl66
+	{color:#4285F4;
+	font-size:10.0pt;
+	font-weight:700;
+	font-family:Arial, sans-serif;
+	mso-font-charset:0;
+	text-align:center;
+	border-top:1.0pt solid #CCCCCC;
+	border-right:1.0pt solid black;
+	border-bottom:1.0pt solid black;
+	border-left:1.0pt solid #CCCCCC;
+	background:#FFF2CC;
+	mso-pattern:black none;
+	white-space:normal;}
+.xl67
 	{font-size:10.0pt;
 	font-family:Arial, sans-serif;
 	mso-font-charset:0;
@@ -63,7 +102,7 @@ td
 	border-bottom:1.0pt solid #CCCCCC;
 	border-left:1.0pt solid #CCCCCC;
 	white-space:normal;}
-.xl67
+.xl68
 	{font-size:12.0pt;
 	font-weight:700;
 	font-family:Calibri, sans-serif;
@@ -76,7 +115,7 @@ td
 	background:#FFF2CC;
 	mso-pattern:black none;
 	white-space:normal;}
-.xl68
+.xl69
 	{font-size:10.0pt;
 	font-family:Arial, sans-serif;
 	mso-font-charset:0;
@@ -87,7 +126,7 @@ td
 	border-bottom:1.0pt solid black;
 	border-left:1.0pt solid #CCCCCC;
 	white-space:normal;}
-.xl69
+.xl70
 	{font-size:10.0pt;
 	font-family:Arial, sans-serif;
 	mso-font-charset:0;
@@ -100,7 +139,7 @@ td
 	background:white;
 	mso-pattern:black none;
 	white-space:normal;}
-.xl70
+.xl71
 	{font-size:10.0pt;
 	font-family:Arial, sans-serif;
 	mso-font-charset:0;
@@ -111,20 +150,6 @@ td
 	border-bottom:1.0pt solid black;
 	border-left:1.0pt solid #CCCCCC;
 	background:white;
-	mso-pattern:black none;
-	white-space:normal;}
-.xl71
-	{color:#4285F4;
-	font-size:12.0pt;
-	font-weight:700;
-	font-family:Calibri, sans-serif;
-	mso-font-charset:0;
-	text-align:center;
-	border-top:1.0pt solid #CCCCCC;
-	border-right:1.0pt solid black;
-	border-bottom:1.0pt solid black;
-	border-left:1.0pt solid #CCCCCC;
-	background:#FFF2CC;
 	mso-pattern:black none;
 	white-space:normal;}
 .xl72
@@ -236,70 +261,28 @@ td
 	border-bottom:1.0pt solid black;
 	border-left:none;
 	white-space:normal;}
-.xl81
-	{color:#4285F4;
-	font-size:12.0pt;
-	font-weight:700;
-	font-family:Calibri, sans-serif;
-	mso-font-charset:0;
-	text-align:center;
-	vertical-align:middle;
-	border-top:1.0pt solid #CCCCCC;
-	border-right:1.0pt solid black;
-	border-bottom:1.0pt solid black;
-	border-left:1.0pt solid #CCCCCC;
-	background:#FFF2CC;
-	mso-pattern:black none;
-	white-space:normal;}
-.xl82
-	{color:#4285F4;
-	font-size:10.0pt;
-	font-weight:700;
-	font-family:Arial, sans-serif;
-	mso-font-charset:0;
-	text-align:center;
-	vertical-align:middle;
-	border-top:1.0pt solid #CCCCCC;
-	border-right:1.0pt solid black;
-	border-bottom:1.0pt solid black;
-	border-left:1.0pt solid #CCCCCC;
-	background:#FFF2CC;
-	mso-pattern:black none;
-	white-space:normal;}
 -->
 </style>
 </head>
 
-<div style='left:3px;overflow:hidden;position:relative'>
-
-<div style='float:left'></div>
-
-</div>
-
-<div style='left:3px;overflow:hidden;position:relative'>
-
-<div style='float:left'></div>
-
-</div>
-
-<div style='max-height:336px'></div>
-
 <body link="#467886" vlink="#96607D">
 
 
-  |   |   |   |   |  
--- | -- | -- | -- | -- | --
-  | Task   2 : Write Pugh chart for the 4 alternative designs shown in figures |  
-  | Design Objectives | Weights | Design 1 | Design 2 |  
-  | Safety | 9 | 0 | -1 |  
-  | Ease of use | 7 | 1 | 1 |  
-  | Portability | 5 | 0 | 0 |  
-  | Use of standard parts | 6 | 0 | 0 |  
-  | Cost | 6 | 0 | -1 |  
-  | Score(+) |   | 7 | 7 |  
-  | Score (-) |   | 0 | -15 |  
-  | Total |   | 7 | -8 |  
-  |   |   |   |   |  
+  |   |   |   |   |   |   |  
+-- | -- | -- | -- | -- | -- | -- | --
+  | Task 2 : Write Pugh chart for the 4 alternative   designs shown in figures |  
+  | Design Objectives | Weights | Design 1 | Design 2 | Design 3 | Design 4 |  
+  | Safety | 9 | 0 | -1 | Datum | 0 |  
+  | Ease of use | 7 | 1 | 1 | Datum | -1 |  
+  | Portability | 5 | 0 | 0 | Datum | 0 |  
+  | Use of standard parts | 6 | 0 | 0 | Datum | 0 |  
+  | Cost | 6 | 0 | -1 | Datum | 0 |  
+  | Score(+) |   | 7 | 7 | 0 | 0 |  
+  | Score (-) |   | 0 | -15 | 0 | -7 |  
+  | Total |   | 7 | -8 | 0 | -7 |  
+  |   |   |   |   |   |   |  
+  |   |   |   |   |   |   |  
+  |   |   |   |   |   |   |  
 
 
 
