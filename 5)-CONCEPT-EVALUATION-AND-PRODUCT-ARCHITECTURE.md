@@ -6,6 +6,8 @@
 
 # 📌 5.2 SELECTED DESIGN
 
+<img width="618" height="595" alt="image" src="https://github.com/user-attachments/assets/0ea2f921-759f-4710-9268-76467b0bf635" />
+
 
 
 # 📌 5.3 PRODUCT ARCHITECTURE
@@ -15,6 +17,7 @@
 
 # 📌 5.4 FUNCTION CLUSTERING
 
+<img width="1280" height="575" alt="image" src="https://github.com/user-attachments/assets/3b46a9f3-0503-436f-ab0c-fb46defbc054" />
 
 
 # 📌 5.5 INTERACTION BETWEEN SUBSYSTEM
