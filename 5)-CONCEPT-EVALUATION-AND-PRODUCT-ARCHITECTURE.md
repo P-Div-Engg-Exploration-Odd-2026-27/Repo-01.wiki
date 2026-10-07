@@ -1,5 +1,313 @@
 # 📌 PUGH CHART
 
+<html xmlns:v="urn:schemas-microsoft-com:vml"
+xmlns:o="urn:schemas-microsoft-com:office:office"
+xmlns:x="urn:schemas-microsoft-com:office:excel"
+xmlns="http://www.w3.org/TR/REC-html40">
+
+<head>
+
+<meta name=ProgId content=Excel.Sheet>
+<meta name=Generator content="Microsoft Excel 15">
+<link id=Main-File rel=Main-File
+href="file:///C:/Users/Harsha/AppData/Local/Temp/msohtmlclip1/01/clip.htm">
+<link rel=File-List
+href="file:///C:/Users/Harsha/AppData/Local/Temp/msohtmlclip1/01/clip_filelist.xml">
+<style>
+<!--table
+	{mso-displayed-decimal-separator:"\.";
+	mso-displayed-thousand-separator:"\,";}
+@page
+	{margin:.75in .7in .75in .7in;
+	mso-header-margin:.3in;
+	mso-footer-margin:.3in;}
+tr
+	{mso-height-source:auto;}
+col
+	{mso-width-source:auto;}
+br
+	{mso-data-placement:same-cell;}
+td
+	{padding-top:1px;
+	padding-right:1px;
+	padding-left:1px;
+	mso-ignore:padding;
+	color:black;
+	font-size:11.0pt;
+	font-weight:400;
+	font-style:normal;
+	text-decoration:none;
+	font-family:"Aptos Narrow", sans-serif;
+	mso-font-charset:0;
+	mso-number-format:General;
+	text-align:general;
+	vertical-align:bottom;
+	border:none;
+	mso-background-source:auto;
+	mso-pattern:auto;
+	mso-protection:locked visible;
+	white-space:nowrap;
+	mso-rotate:0;}
+.xl65
+	{font-size:10.0pt;
+	font-family:Arial, sans-serif;
+	mso-font-charset:0;
+	border:1.0pt solid #CCCCCC;
+	white-space:normal;}
+.xl66
+	{font-size:10.0pt;
+	font-family:Arial, sans-serif;
+	mso-font-charset:0;
+	border-top:1.0pt solid #CCCCCC;
+	border-right:1.0pt solid black;
+	border-bottom:1.0pt solid #CCCCCC;
+	border-left:1.0pt solid #CCCCCC;
+	white-space:normal;}
+.xl67
+	{font-size:12.0pt;
+	font-weight:700;
+	font-family:Calibri, sans-serif;
+	mso-font-charset:0;
+	text-align:center;
+	border-top:1.0pt solid #CCCCCC;
+	border-right:1.0pt solid black;
+	border-bottom:1.0pt solid black;
+	border-left:1.0pt solid #CCCCCC;
+	background:#FFF2CC;
+	mso-pattern:black none;
+	white-space:normal;}
+.xl68
+	{font-size:10.0pt;
+	font-family:Arial, sans-serif;
+	mso-font-charset:0;
+	text-align:center;
+	vertical-align:middle;
+	border-top:1.0pt solid #CCCCCC;
+	border-right:1.0pt solid black;
+	border-bottom:1.0pt solid black;
+	border-left:1.0pt solid #CCCCCC;
+	white-space:normal;}
+.xl69
+	{font-size:10.0pt;
+	font-family:Arial, sans-serif;
+	mso-font-charset:0;
+	text-align:center;
+	vertical-align:middle;
+	border-top:1.0pt solid #CCCCCC;
+	border-right:1.0pt solid black;
+	border-bottom:1.0pt solid #CCCCCC;
+	border-left:1.0pt solid #CCCCCC;
+	background:white;
+	mso-pattern:black none;
+	white-space:normal;}
+.xl70
+	{font-size:10.0pt;
+	font-family:Arial, sans-serif;
+	mso-font-charset:0;
+	text-align:center;
+	vertical-align:middle;
+	border-top:1.0pt solid #CCCCCC;
+	border-right:1.0pt solid black;
+	border-bottom:1.0pt solid black;
+	border-left:1.0pt solid #CCCCCC;
+	background:white;
+	mso-pattern:black none;
+	white-space:normal;}
+.xl71
+	{color:#4285F4;
+	font-size:12.0pt;
+	font-weight:700;
+	font-family:Calibri, sans-serif;
+	mso-font-charset:0;
+	text-align:center;
+	border-top:1.0pt solid #CCCCCC;
+	border-right:1.0pt solid black;
+	border-bottom:1.0pt solid black;
+	border-left:1.0pt solid #CCCCCC;
+	background:#FFF2CC;
+	mso-pattern:black none;
+	white-space:normal;}
+.xl72
+	{font-size:10.0pt;
+	font-family:Arial, sans-serif;
+	mso-font-charset:0;
+	border-top:1.0pt solid #CCCCCC;
+	border-right:1.0pt solid black;
+	border-bottom:1.0pt solid black;
+	border-left:1.0pt solid #CCCCCC;
+	background:#B6D7A8;
+	mso-pattern:black none;
+	white-space:normal;}
+.xl73
+	{font-size:10.0pt;
+	font-family:Arial, sans-serif;
+	mso-font-charset:0;
+	vertical-align:middle;
+	border-top:1.0pt solid #CCCCCC;
+	border-right:1.0pt solid black;
+	border-bottom:1.0pt solid black;
+	border-left:1.0pt solid #CCCCCC;
+	background:#B6D7A8;
+	mso-pattern:black none;
+	white-space:normal;}
+.xl74
+	{font-size:10.0pt;
+	font-family:Arial, sans-serif;
+	mso-font-charset:0;
+	text-align:center;
+	vertical-align:middle;
+	border-top:1.0pt solid #CCCCCC;
+	border-right:1.0pt solid black;
+	border-bottom:1.0pt solid black;
+	border-left:1.0pt solid #CCCCCC;
+	background:#B6D7A8;
+	mso-pattern:black none;
+	white-space:normal;}
+.xl75
+	{font-size:10.0pt;
+	font-family:Arial, sans-serif;
+	mso-font-charset:0;
+	border-top:1.0pt solid #CCCCCC;
+	border-right:1.0pt solid black;
+	border-bottom:1.0pt solid black;
+	border-left:1.0pt solid #CCCCCC;
+	background:#EAD1DC;
+	mso-pattern:black none;
+	white-space:normal;}
+.xl76
+	{font-size:10.0pt;
+	font-family:Arial, sans-serif;
+	mso-font-charset:0;
+	vertical-align:middle;
+	border-top:1.0pt solid #CCCCCC;
+	border-right:1.0pt solid black;
+	border-bottom:1.0pt solid black;
+	border-left:1.0pt solid #CCCCCC;
+	background:#EAD1DC;
+	mso-pattern:black none;
+	white-space:normal;}
+.xl77
+	{font-size:10.0pt;
+	font-weight:700;
+	font-family:Arial, sans-serif;
+	mso-font-charset:0;
+	text-align:center;
+	vertical-align:middle;
+	border-top:1.0pt solid #CCCCCC;
+	border-right:1.0pt solid black;
+	border-bottom:1.0pt solid black;
+	border-left:1.0pt solid #CCCCCC;
+	background:#EAD1DC;
+	mso-pattern:black none;
+	white-space:normal;}
+.xl78
+	{color:#FF9900;
+	font-size:14.0pt;
+	font-weight:700;
+	font-family:Arial, sans-serif;
+	mso-font-charset:0;
+	text-align:center;
+	border-top:1.0pt solid #CCCCCC;
+	border-right:none;
+	border-bottom:1.0pt solid black;
+	border-left:1.0pt solid #CCCCCC;
+	white-space:normal;}
+.xl79
+	{color:#FF9900;
+	font-size:14.0pt;
+	font-weight:700;
+	font-family:Arial, sans-serif;
+	mso-font-charset:0;
+	text-align:center;
+	border-top:1.0pt solid #CCCCCC;
+	border-right:none;
+	border-bottom:1.0pt solid black;
+	border-left:none;
+	white-space:normal;}
+.xl80
+	{color:#FF9900;
+	font-size:14.0pt;
+	font-weight:700;
+	font-family:Arial, sans-serif;
+	mso-font-charset:0;
+	text-align:center;
+	border-top:1.0pt solid #CCCCCC;
+	border-right:1.0pt solid #CCCCCC;
+	border-bottom:1.0pt solid black;
+	border-left:none;
+	white-space:normal;}
+.xl81
+	{color:#4285F4;
+	font-size:12.0pt;
+	font-weight:700;
+	font-family:Calibri, sans-serif;
+	mso-font-charset:0;
+	text-align:center;
+	vertical-align:middle;
+	border-top:1.0pt solid #CCCCCC;
+	border-right:1.0pt solid black;
+	border-bottom:1.0pt solid black;
+	border-left:1.0pt solid #CCCCCC;
+	background:#FFF2CC;
+	mso-pattern:black none;
+	white-space:normal;}
+.xl82
+	{color:#4285F4;
+	font-size:10.0pt;
+	font-weight:700;
+	font-family:Arial, sans-serif;
+	mso-font-charset:0;
+	text-align:center;
+	vertical-align:middle;
+	border-top:1.0pt solid #CCCCCC;
+	border-right:1.0pt solid black;
+	border-bottom:1.0pt solid black;
+	border-left:1.0pt solid #CCCCCC;
+	background:#FFF2CC;
+	mso-pattern:black none;
+	white-space:normal;}
+-->
+</style>
+</head>
+
+<div style='left:3px;overflow:hidden;position:relative'>
+
+<div style='float:left'></div>
+
+</div>
+
+<div style='left:3px;overflow:hidden;position:relative'>
+
+<div style='float:left'></div>
+
+</div>
+
+<div style='max-height:336px'></div>
+
+<body link="#467886" vlink="#96607D">
+
+
+  |   |   |   |   |  
+-- | -- | -- | -- | -- | --
+  | Task   2 : Write Pugh chart for the 4 alternative designs shown in figures |  
+  | Design Objectives | Weights | Design 1 | Design 2 |  
+  | Safety | 9 | 0 | -1 |  
+  | Ease of use | 7 | 1 | 1 |  
+  | Portability | 5 | 0 | 0 |  
+  | Use of standard parts | 6 | 0 | 0 |  
+  | Cost | 6 | 0 | -1 |  
+  | Score(+) |   | 7 | 7 |  
+  | Score (-) |   | 0 | -15 |  
+  | Total |   | 7 | -8 |  
+  |   |   |   |   |  
+
+
+
+</body>
+
+</html>
+
+
 # 📌 5.1 JUSTIFICATION FOR SCORE GIVEN
 
 <html xmlns:v="urn:schemas-microsoft-com:vml"
