@@ -2,6 +2,261 @@
 
 # 📌 5.1 JUSTIFICATION FOR SCORE GIVEN
 
+<html xmlns:v="urn:schemas-microsoft-com:vml"
+xmlns:o="urn:schemas-microsoft-com:office:office"
+xmlns:x="urn:schemas-microsoft-com:office:excel"
+xmlns="http://www.w3.org/TR/REC-html40">
+
+<head>
+
+<meta name=ProgId content=Excel.Sheet>
+<meta name=Generator content="Microsoft Excel 15">
+<link id=Main-File rel=Main-File
+href="file:///C:/Users/Harsha/AppData/Local/Temp/msohtmlclip1/01/clip.htm">
+<link rel=File-List
+href="file:///C:/Users/Harsha/AppData/Local/Temp/msohtmlclip1/01/clip_filelist.xml">
+<style>
+<!--table
+	{mso-displayed-decimal-separator:"\.";
+	mso-displayed-thousand-separator:"\,";}
+@page
+	{margin:.75in .7in .75in .7in;
+	mso-header-margin:.3in;
+	mso-footer-margin:.3in;}
+tr
+	{mso-height-source:auto;}
+col
+	{mso-width-source:auto;}
+br
+	{mso-data-placement:same-cell;}
+td
+	{padding-top:1px;
+	padding-right:1px;
+	padding-left:1px;
+	mso-ignore:padding;
+	color:black;
+	font-size:11.0pt;
+	font-weight:400;
+	font-style:normal;
+	text-decoration:none;
+	font-family:"Aptos Narrow", sans-serif;
+	mso-font-charset:0;
+	mso-number-format:General;
+	text-align:general;
+	vertical-align:bottom;
+	border:none;
+	mso-background-source:auto;
+	mso-pattern:auto;
+	mso-protection:locked visible;
+	white-space:nowrap;
+	mso-rotate:0;}
+.xl65
+	{font-size:10.0pt;
+	font-family:Arial, sans-serif;
+	mso-font-charset:0;
+	border:1.0pt solid #CCCCCC;
+	white-space:normal;}
+.xl66
+	{font-size:10.0pt;
+	font-family:Arial, sans-serif;
+	mso-font-charset:0;
+	border-top:1.0pt solid #CCCCCC;
+	border-right:1.0pt solid black;
+	border-bottom:1.0pt solid #CCCCCC;
+	border-left:1.0pt solid #CCCCCC;
+	white-space:normal;}
+.xl67
+	{font-size:12.0pt;
+	font-weight:700;
+	font-family:"Times New Roman", serif;
+	mso-font-charset:0;
+	text-align:center;
+	border-top:1.0pt solid #CCCCCC;
+	border-right:1.0pt solid black;
+	border-bottom:1.0pt solid black;
+	border-left:1.0pt solid #CCCCCC;
+	white-space:normal;}
+.xl68
+	{font-size:12.0pt;
+	font-weight:700;
+	font-family:Calibri, sans-serif;
+	mso-font-charset:0;
+	text-align:center;
+	border-top:1.0pt solid #CCCCCC;
+	border-right:1.0pt solid black;
+	border-bottom:1.0pt solid black;
+	border-left:1.0pt solid #CCCCCC;
+	background:#FFF2CC;
+	mso-pattern:black none;
+	white-space:normal;}
+.xl69
+	{font-size:10.0pt;
+	font-family:Arial, sans-serif;
+	mso-font-charset:0;
+	text-align:center;
+	vertical-align:middle;
+	border-top:1.0pt solid #CCCCCC;
+	border-right:1.0pt solid black;
+	border-bottom:1.0pt solid black;
+	border-left:1.0pt solid #CCCCCC;
+	white-space:normal;}
+.xl70
+	{font-size:10.0pt;
+	font-family:Arial, sans-serif;
+	mso-font-charset:0;
+	vertical-align:top;
+	border-top:1.0pt solid #CCCCCC;
+	border-right:1.0pt solid black;
+	border-bottom:1.0pt solid black;
+	border-left:1.0pt solid #CCCCCC;
+	white-space:normal;}
+.xl71
+	{font-size:10.0pt;
+	font-family:Arial, sans-serif;
+	mso-font-charset:0;
+	text-align:center;
+	vertical-align:middle;
+	border-top:1.0pt solid #CCCCCC;
+	border-right:1.0pt solid black;
+	border-bottom:1.0pt solid #CCCCCC;
+	border-left:1.0pt solid #CCCCCC;
+	background:white;
+	mso-pattern:black none;
+	white-space:normal;}
+.xl72
+	{font-size:10.0pt;
+	font-family:Arial, sans-serif;
+	mso-font-charset:0;
+	text-align:center;
+	vertical-align:middle;
+	border-top:1.0pt solid #CCCCCC;
+	border-right:1.0pt solid black;
+	border-bottom:1.0pt solid black;
+	border-left:1.0pt solid #CCCCCC;
+	background:white;
+	mso-pattern:black none;
+	white-space:normal;}
+.xl73
+	{font-size:14.0pt;
+	font-weight:700;
+	font-family:Arial, sans-serif;
+	mso-font-charset:0;
+	text-align:center;
+	border-top:1.0pt solid #CCCCCC;
+	border-right:none;
+	border-bottom:1.0pt solid black;
+	border-left:1.0pt solid #CCCCCC;
+	background:#CCCCCC;
+	mso-pattern:black none;
+	white-space:normal;}
+.xl74
+	{font-size:14.0pt;
+	font-weight:700;
+	font-family:Arial, sans-serif;
+	mso-font-charset:0;
+	text-align:center;
+	border-top:1.0pt solid #CCCCCC;
+	border-right:none;
+	border-bottom:1.0pt solid black;
+	border-left:none;
+	background:#CCCCCC;
+	mso-pattern:black none;
+	white-space:normal;}
+.xl75
+	{font-size:14.0pt;
+	font-weight:700;
+	font-family:Arial, sans-serif;
+	mso-font-charset:0;
+	text-align:center;
+	border-top:1.0pt solid #CCCCCC;
+	border-right:1.0pt solid #CCCCCC;
+	border-bottom:1.0pt solid black;
+	border-left:none;
+	background:#CCCCCC;
+	mso-pattern:black none;
+	white-space:normal;}
+.xl76
+	{font-size:12.0pt;
+	font-weight:700;
+	font-family:"Times New Roman", serif;
+	mso-font-charset:0;
+	text-align:center;
+	vertical-align:middle;
+	border-top:1.0pt solid black;
+	border-right:1.0pt solid black;
+	border-bottom:none;
+	border-left:1.0pt solid black;
+	white-space:normal;}
+.xl77
+	{font-size:12.0pt;
+	font-weight:700;
+	font-family:"Times New Roman", serif;
+	mso-font-charset:0;
+	text-align:center;
+	vertical-align:middle;
+	border-top:none;
+	border-right:1.0pt solid black;
+	border-bottom:none;
+	border-left:1.0pt solid black;
+	white-space:normal;}
+.xl78
+	{font-size:12.0pt;
+	font-weight:700;
+	font-family:"Times New Roman", serif;
+	mso-font-charset:0;
+	text-align:center;
+	vertical-align:middle;
+	border-top:none;
+	border-right:1.0pt solid black;
+	border-bottom:1.0pt solid black;
+	border-left:1.0pt solid black;
+	white-space:normal;}
+-->
+</style>
+</head>
+
+<div style='max-height:104px'></div>
+
+<div style='max-height:105px'></div>
+
+<div style='max-height:105px'></div>
+
+<div style='max-height:105px'></div>
+
+<body link="#467886" vlink="#96607D">
+
+
+  |   |   |   |   |  
+-- | -- | -- | -- | -- | --
+  | Task   3 : Justification for the scores given
+  | Design No. | Objective | score allocated | Justification   for the Score |  
+  | 1 | Safety | 0 | datum and design 1 has the same   shape and same wheight. |  
+  || Ease of use | 1 | design 1 has circular dom for   which rotation of head is easy. |  
+  | |portrability | 0 | Both datum and design 1 are   easily portabel |  
+  | |Use of standard parts | 0 | in both datum and design same   parts are used |  
+  | |Cost | 0 | Both datum and design costs same |  
+  | 2 | Safety | -1 | design 2has more weight than   datum |  
+  | |Ease of use | 1 | design 2 has circular domb for   which rotation of head is easy |  
+  | |Portability | 0 | it is also easily portable like   the datum |  
+  | |Use of standard parts | 0 | in datum and design 2 same parts   are used |  
+  | |Cost | -1 | in design 2 there is use of 3   servo motors |  
+  | 3 | Safety | 0 | DATUM. |  
+  | |Ease of use | 0 | DATUM. |  
+  | |Portability | 0 | DATUM. |  
+  | |Use of standard parts | 0 | DATUM. |  
+  | |Cost | 0 | DATUM. |  
+  | 4 | Safety | 0 | design 4 and datum has same   weight and same internal parts used |  
+  | |Ease of use | -1 | Design 4 has square shape so,   360(degree) rotation is difficult |  
+  | |Portability | 0 | as mass is uniformly ditributed   it is easy to carry as the datum |  
+  | |Use of standard parts | 0 | same parts are used as used in   the datum |  
+  | |Cost | 0 | it also costs near same as the   datum beacause all parts are same |  
+  |   |   |   |   |  
+
+
+
+</body>
+
+</html>
 
 
 
