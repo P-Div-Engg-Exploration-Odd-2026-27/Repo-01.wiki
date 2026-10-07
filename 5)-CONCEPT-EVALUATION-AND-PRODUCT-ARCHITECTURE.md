@@ -269,8 +269,9 @@ td
 
 # 📌 5.3 PRODUCT ARCHITECTURE
 
+ACTIVITY 2.1 : FUNCTION CLUSTERING
 
-
+<img width="1280" height="575" alt="image" src="https://github.com/user-attachments/assets/3b46a9f3-0503-436f-ab0c-fb46defbc054" />
 
 # 📌 5.4 FUNCTION CLUSTERING
 
