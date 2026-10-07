@@ -4,23 +4,20 @@
 
 
 
-# 📌 SELECTED DESIGN
+# 📌 5.2 SELECTED DESIGN
 
 
 
-# 📌 5.1 PRODUCT ARCHITECTURE
-
-
-
-
-# 📌 5.1 FUNCTION CLUSTERING
+# 📌 5.3 PRODUCT ARCHITECTURE
 
 
 
 
+# 📌 5.4 FUNCTION CLUSTERING
 
-# 📌 5.1 INTERACTION BETWEEN SUBSYTEMS
 
+
+# 📌 5.5 INTERACTION BETWEEN SUBSYSTEM
 
 <html xmlns:v="urn:schemas-microsoft-com:vml"
 xmlns:o="urn:schemas-microsoft-com:office:office"
@@ -189,5 +186,3 @@ td
 </body>
 
 </html>
-
-
