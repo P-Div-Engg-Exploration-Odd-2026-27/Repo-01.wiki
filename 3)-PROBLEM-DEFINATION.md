@@ -180,65 +180,6 @@ td
 
 </html>
 
-# 📌 3.2 BASIC SURVEY AND REQUIREMENTS
-
-## Basic Survey and Requirements – Observation from Survey
-
-| Sr. No. | Observation from Survey | Basic Requirement / Answer |
-|---:|---|---|
-| 1 | The toy should perform different movements. | It should stand firmly, rotate, move forward and backward, and oscillate its hands. |
-| 2 | The toy should have an attractive appearance. | It should look attractive and modern. |
-| 3 | The toy should be suitable for a desktop. | It should be approximately 15 cm high and 10 cm wide. |
-| 4 | The toy should be affordable. | It should be low-cost. |
-| 5 | The toy should indicate when it has started. | It should indicate startup through dome/hand movement or an LED. |
-| 6 | The toy should be suitable for desktop use. | It should be kept on a desk or table. |
-| 7 | The toy should interact with a person. | It should interact with a person for about 1–2 minutes. |
-| 8 | The toy should be portable. | It should operate using a battery. |
-| 9 | The toy should operate for a reasonable time. | It should run for at least 1 hour after a full charge. |
-| 10 | The toy should be easy to handle. | It should be lightweight. |
-| 11 | The toy should have a suitable body shape. | It should have a cylindrical shape. |
-| 12 | The toy should be easy to operate. | It should have a simple and user-friendly control system. |
-| 13 | The toy should support repeated use. | It should use a rechargeable battery. |
-| 14 | The toy should remain stable during operation. | It should have a balanced and stable base. |
-| 15 | The toy should have automatic electronic control. | It should use a microcontroller. |
-| 16 | The toy should return to its initial position. | Motors and servos should control the return movement. |
-| 17 | The user should know the battery status. | Battery level should be indicated using an LED/display. |
-| 18 | The toy should be able to move its arms. | Servo motors should be used for arm movement. |
-| 19 | The toy should move forward and backward. | DC motors should be used for movement. |
-| 20 | The toy should detect a person. | IR sensors should be used for person detection. |
-
-# 📌 3.3 IDENTIFYING CLIENTS OBJECTIVES
-
-## Identifying Client Objectives
-
-| Sr. No. | Client Requirement / Observation | Identified Client Objective |
-|---:|---|---|
-| 1 | Toy should stand firmly, move forward/backward, rotate and move its hands. | To provide stable and multifunctional movement. |
-| 2 | Toy should look attractive and modern. | To develop an attractive and modern-looking toy. |
-| 3 | Toy should be 15 cm high and 10 cm wide. | To keep the toy compact and suitable for desktop use. |
-| 4 | Toy should be low-cost and affordable. | To develop a cost-effective toy. |
-| 5 | Toy should indicate when it has started. | To provide a clear startup/status indication. |
-| 6 | Toy should be kept on a desk. | To make the toy suitable for desktop environments. |
-| 7 | Toy should interact with a person for 1–2 minutes. | To provide engaging human–toy interaction. |
-| 8 | Toy should operate using a battery. | To provide portable battery-powered operation. |
-| 9 | Toy should run for at least one hour after full charge. | To achieve sufficient battery operating time. |
-| 10 | Toy should be lightweight. | To reduce the overall weight and make it easy to handle. |
-| 11 | Toy should have a cylindrical shape. | To provide a compact and suitable body design. |
-| 12 | Toy should be easy to use. | To provide simple and user-friendly operation. |
-| 13 | Toy should use a rechargeable battery. | To provide convenient and reusable power supply. |
-| 14 | Toy should remain stable using a balanced base. | To ensure stability during movement and interaction. |
-| 15 | Toy should be controlled using a microcontroller. | To provide automatic and reliable control of the system. |
-| 16 | Toy should return to its original state after functioning. | To restore the toy to its initial position automatically. |
-| 17 | Toy should indicate its battery level. | To provide clear battery-status information to the user. |
-| 18 | Arms should move using servo motors. | To provide controlled and attractive arm movement. |
-| 19 | Toy should move forward and backward using motors. | To provide controlled directional movement. |
-| 20 | Toy should detect a person using IR sensors. | To enable automatic human detection and interaction. |
-
-# 📌 PROBLEM DEFINATION VERSION 1.1
-
-
-
-The main objective of this project is to design and develop a low-cost, lightweight, attractive, compact, and user-friendly desktop toy that can provide an interactive experience with humans. The toy should be capable of detecting a person using sensors and responding through different movements such as forward and backward motion, 360° rotation, dome rotation, and arm movement. It should have a stable and balanced base so that it does not fall during operation and should be compact enough to fit comfortably on a desktop. The toy should operate using a rechargeable battery with a target operating time of at least one hour and should provide a clear indication of its battery status. A microcontroller-based control system should coordinate the sensors, motors, and servo motors to achieve smooth and controlled operation. The design should also allow the toy to return to its original position after interaction. In addition, the toy should be easy to use, safe, energy-efficient, durable, and economical, while maintaining an attractive modern appearance. The overall system must fit within the specified size and budget while providing reliable human interaction and engaging movements.
 
 # 📌 3.4 IDENTIFYING CONSTRAINTS
 
