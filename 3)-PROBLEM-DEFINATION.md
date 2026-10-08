@@ -1,6 +1,78 @@
 
-# NEED STATEMENT
+#  📌NEED STATEMENT
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Desktop Toy - Need Statement</title>
 
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f6f8;
+            margin: 0;
+            padding: 40px;
+            color: #222;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: auto;
+            background: white;
+            padding: 35px;
+            border-radius: 15px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+        }
+
+        h1 {
+            text-align: center;
+            color: #1a5276;
+            margin-bottom: 25px;
+        }
+
+        p {
+            font-size: 18px;
+            line-height: 1.8;
+            text-align: justify;
+            margin-bottom: 20px;
+        }
+
+        .highlight {
+            font-weight: bold;
+            color: #1a5276;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+        <h1>Need Statement – Interactive Desktop Toy</h1>
+
+        <p>
+            The proposed desktop toy is designed to address this need by creating an
+            <span class="highlight">interactive and responsive companion</span> for users.
+            The toy should be able to detect nearby human movement and respond through
+            coordinated movements of its head, arms, and body. It should be capable of
+            moving forward, backward, and rotating in different directions, including
+            360-degree movement, using a compact wheel-based mechanism. The head and
+            arms should also provide movement to make the toy appear more expressive
+            and engaging.
+        </p>
+
+        <p>
+            The toy needs to be small enough for a desktop environment, stable during
+            movement, easy to operate, and safe for regular use. Its structure should
+            be lightweight while providing sufficient strength and balance. The design
+            should also use a <span class="highlight">simple and efficient mechanical
+            system</span> with minimum components to reduce complexity and cost.
+        </p>
+
+    </div>
+
+</body>
+</html>
 # 📌 3.1 QUESTION AND ANSWER
 
 <html xmlns:v="urn:schemas-microsoft-com:vml"
