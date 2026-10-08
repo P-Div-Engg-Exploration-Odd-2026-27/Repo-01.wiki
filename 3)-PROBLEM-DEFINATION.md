@@ -1,6 +1,82 @@
 
 #  📌NEED STATEMENT
-<!DOCTYPE html>
+The proposed desktop toy is designed to address this need by creating an interactive and responsive companion for users. The toy should be able to detect nearby human movement and respond through coordinated movements of its head, arms, and body. It should be capable of moving forward, backward, and rotating in different directions, including 360-degree movement, using a compact wheel-based mechanism. The head and arms should also provide movement to make the toy appear more expressive and engaging.
+
+# 📌 3.1 QUESTION AND ANSWER
+
+<html xmlns:v="urn:schemas-microsoft-com:vml"
+xmlns:o="urn:schemas-microsoft-com:office:office"
+xmlns:x="urn:schemas-microsoft-com:office:excel"
+xmlns="http://www.w3.org/TR/REC-html40">
+
+<head>
+
+<meta name=ProgId content=Excel.Sheet>
+<meta name=Generator content="Microsoft Excel 15">
+<link id=Main-File rel=Main-File
+href="file:///C:/Users/Dell/AppData/Local/Temp/msohtmlclip1/01/clip.htm">
+<link rel=File-List
+href="file:///C:/Users/Dell/AppData/Local/Temp/msohtmlclip1/01/clip_filelist.xml">
+<style>
+<!--table
+	{mso-displayed-decimal-separator:"\.";
+	mso-displayed-thousand-separator:"\,";}
+@page
+	{margin:.75in .7in .75in .7in;
+	mso-header-margin:.3in;
+	mso-footer-margin:.3in;}
+tr
+	{mso-height-source:auto;}
+col
+	{mso-width-source:auto;}
+br
+	{mso-data-placement:same-cell;}
+td
+	{padding-top:1px;
+	padding-right:1px;
+	padding-left:1px;
+	mso-ignore:padding;
+	color:black;
+	font-size:11.0pt;
+	font-weight:400;
+	font-style:normal;
+	text-decoration:none;
+	font-family:Calibri, sans-serif;
+	mso-font-charset:0;
+	mso-number-format:General;
+	text-align:general;
+	vertical-align:bottom;
+	border:none;
+	mso-background-source:auto;
+	mso-pattern:auto;
+	mso-protection:locked visible;
+	white-space:nowrap;
+	mso-rotate:0;}
+.xl63
+	{font-size:10.0pt;
+	font-family:Arial, sans-serif;
+	mso-font-charset:0;
+	text-align:center;
+	border-top:1.0pt solid #CCCCCC;
+	border-right:1.0pt solid black;
+	border-bottom:1.0pt solid black;
+	border-left:1.0pt solid #CCCCCC;
+	background:#D2F1DA;
+	mso-pattern:black none;
+	white-space:normal;}
+.xl64
+	{font-size:10.0pt;
+	font-family:Arial, sans-serif;
+	mso-font-charset:0;
+	text-align:center;
+	border:1.0pt solid black;
+	background:#8DB5F8;
+	mso-pattern:black none;
+	white-space:normal;}
+.xl65
+	{font-weight:700;
+	font-family:Arial, sans-serif;
+	mso-font-charset:0<!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
@@ -147,7 +223,7 @@ td
 .xl65
 	{font-weight:700;
 	font-family:Arial, sans-serif;
-	mso-font-charset:0;
+	mso-font-charset:0;;
 	text-align:center;
 	border-top:1.0pt solid black;
 	border-right:1.0pt solid black;
