@@ -210,74 +210,8 @@ TEAM-1 | Functions from User Perspective | Functions from Designer   perspective
 
 # 📌  4.2 FUNCTION TREE
 
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Desktop Toy - Function Tree</title>
+<img width="737" height="442" alt="image" src="https://github.com/user-attachments/assets/c68529e6-ce69-4a18-9989-5898a968da72" />
 
-    <style>
-        * {
-            box-sizing: border-box;
-            margin: 0;
-            padding: 0;
-        }
-
-        body {
-            font-family: Arial, Helvetica, sans-serif;
-            background: #f4f7fb;
-            color: #222;
-            padding: 30px;
-        }
-
-        .container {
-            max-width: 1200px;
-            margin: auto;
-        }
-
-        header {
-            text-align: center;
-            margin-bottom: 35px;
-        }
-
-        header h1 {
-            background: #263b8f;
-            color: white;
-            padding: 18px;
-            border-radius: 10px;
-            font-size: 32px;
-            letter-spacing: 1px;
-        }
-
-        header p {
-            margin-top: 10px;
-            color: #555;
-            font-size: 17px;
-        }
-
-        .tree {
-            display: flex;
-            flex-direction: column;
-            align-items: center;
-        }
-
-        .main-node {
-            background: white;
-            border: 3px solid #263b8f;
-            padding: 18px 45px;
-            border-radius: 12px;
-            font-size: 24px;
-            font-weight: bold;
-            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
-            position: relative;
-        }
-
-        .vertical-line {
-            width: 3px;
-            height: 35px;
-            background: #777;
-        }
 
 # 📌 MORPHOLOGICAL CHART
 
