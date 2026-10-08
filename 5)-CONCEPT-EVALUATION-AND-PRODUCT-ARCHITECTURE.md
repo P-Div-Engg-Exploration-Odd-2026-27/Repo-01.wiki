@@ -561,50 +561,12 @@ td
 # 📌 5.3 PRODUCT ARCHITECTURE
 
 ACTIVITY 2.1 : FUNCTION CLUSTERING
-<html>
-<body>
-<!--StartFragment--><google-sheets-html-origin><style type="text/css"><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--></style>
- 
---
+<img width="660" height="431" alt="image" src="https://github.com/user-attachments/assets/76a127eb-76d3-4342-bbe3-3fb8c2aaa453" />
 
-
-
-
-
-
-
-
-
-
-
-
-<!--EndFragment-->
-</body>
-</html>
 
 
 # 📌 5.4 FUNCTION CLUSTERING
-
-<html>
-<body>
-<!--StartFragment--><google-sheets-html-origin><style type="text/css"><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--></style>
- 
---
-
-
-
-
-
-
-
-
-
-
-
-
-<!--EndFragment-->
-</body>
-</html>
+<img width="660" height="431" alt="image" src="https://github.com/user-attachments/assets/fae41208-6421-4b23-9933-89dc32c08009" />
 
 
 # 📌 5.5 INTERACTION BETWEEN SUBSYSTEM
