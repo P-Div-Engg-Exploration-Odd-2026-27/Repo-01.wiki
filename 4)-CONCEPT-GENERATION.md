@@ -210,231 +210,74 @@ TEAM-1 | Functions from User Perspective | Functions from Designer   perspective
 
 # 📌  4.2 FUNCTION TREE
 
-<html xmlns:v="urn:schemas-microsoft-com:vml"
-xmlns:o="urn:schemas-microsoft-com:office:office"
-xmlns:x="urn:schemas-microsoft-com:office:excel"
-xmlns="http://www.w3.org/TR/REC-html40">
-
+<!DOCTYPE html>
+<html lang="en">
 <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Desktop Toy - Function Tree</title>
 
-<meta name=ProgId content=Excel.Sheet>
-<meta name=Generator content="Microsoft Excel 15">
-<link id=Main-File rel=Main-File
-href="file:///C:/Users/Dell/AppData/Local/Temp/msohtmlclip1/01/clip.htm">
-<link rel=File-List
-href="file:///C:/Users/Dell/AppData/Local/Temp/msohtmlclip1/01/clip_filelist.xml">
-<!--[if !mso]>
-<style>
-v\:* {behavior:url(#default#VML);}
-o\:* {behavior:url(#default#VML);}
-x\:* {behavior:url(#default#VML);}
-.shape {behavior:url(#default#VML);}
-</style>
-<![endif]-->
-<style>
-<!--table
-	{mso-displayed-decimal-separator:"\.";
-	mso-displayed-thousand-separator:"\,";}
-@page
-	{margin:.75in .7in .75in .7in;
-	mso-header-margin:.3in;
-	mso-footer-margin:.3in;}
-tr
-	{mso-height-source:auto;}
-col
-	{mso-width-source:auto;}
-br
-	{mso-data-placement:same-cell;}
-td
-	{padding:0px;
-	mso-ignore:padding;
-	color:black;
-	font-size:11.0pt;
-	font-weight:400;
-	font-style:normal;
-	text-decoration:none;
-	font-family:Calibri, sans-serif;
-	mso-font-charset:0;
-	mso-number-format:General;
-	text-align:general;
-	vertical-align:bottom;
-	border:none;
-	mso-background-source:auto;
-	mso-pattern:auto;
-	mso-protection:locked visible;
-	white-space:nowrap;
-	mso-rotate:0;}
-.xl63
-	{font-size:10.0pt;
-	font-family:Arial, sans-serif;
-	mso-font-charset:0;
-	border-top:1.0pt solid #CCCCCC;
-	border-right:1.0pt solid black;
-	border-bottom:1.0pt solid #CCCCCC;
-	border-left:1.0pt solid #CCCCCC;
-	white-space:normal;}
-.xl64
-	{font-size:10.0pt;
-	font-family:Arial, sans-serif;
-	mso-font-charset:0;
-	border:1.0pt solid #CCCCCC;
-	white-space:normal;}
-.xl65
-	{font-size:12.0pt;
-	font-weight:700;
-	font-family:Arial, sans-serif;
-	mso-font-charset:0;
-	text-align:center;
-	border-top:1.0pt solid black;
-	border-right:none;
-	border-bottom:1.0pt solid #CCCCCC;
-	border-left:1.0pt solid black;
-	background:#A4C2F4;
-	mso-pattern:black none;
-	white-space:normal;}
-.xl66
-	{font-size:12.0pt;
-	font-weight:700;
-	font-family:Arial, sans-serif;
-	mso-font-charset:0;
-	text-align:center;
-	border-top:1.0pt solid black;
-	border-right:none;
-	border-bottom:1.0pt solid #CCCCCC;
-	border-left:none;
-	background:#A4C2F4;
-	mso-pattern:black none;
-	white-space:normal;}
-.xl67
-	{font-size:12.0pt;
-	font-weight:700;
-	font-family:Arial, sans-serif;
-	mso-font-charset:0;
-	text-align:center;
-	border-top:1.0pt solid black;
-	border-right:1.0pt solid black;
-	border-bottom:1.0pt solid #CCCCCC;
-	border-left:none;
-	background:#A4C2F4;
-	mso-pattern:black none;
-	white-space:normal;}
-.xl68
-	{font-size:10.0pt;
-	font-family:Arial, sans-serif;
-	mso-font-charset:0;
-	vertical-align:middle;
-	border-top:1.0pt solid #CCCCCC;
-	border-right:none;
-	border-bottom:none;
-	border-left:1.0pt solid #CCCCCC;
-	white-space:normal;}
-.xl69
-	{font-size:10.0pt;
-	font-family:Arial, sans-serif;
-	mso-font-charset:0;
-	vertical-align:middle;
-	border-top:1.0pt solid #CCCCCC;
-	border-right:none;
-	border-bottom:none;
-	border-left:none;
-	white-space:normal;}
-.xl70
-	{font-size:10.0pt;
-	font-family:Arial, sans-serif;
-	mso-font-charset:0;
-	vertical-align:middle;
-	border-top:1.0pt solid #CCCCCC;
-	border-right:1.0pt solid #CCCCCC;
-	border-bottom:none;
-	border-left:none;
-	white-space:normal;}
-.xl71
-	{font-size:10.0pt;
-	font-family:Arial, sans-serif;
-	mso-font-charset:0;
-	vertical-align:middle;
-	border-top:none;
-	border-right:none;
-	border-bottom:none;
-	border-left:1.0pt solid #CCCCCC;
-	white-space:normal;}
-.xl72
-	{font-size:10.0pt;
-	font-family:Arial, sans-serif;
-	mso-font-charset:0;
-	vertical-align:middle;
-	white-space:normal;}
-.xl73
-	{font-size:10.0pt;
-	font-family:Arial, sans-serif;
-	mso-font-charset:0;
-	vertical-align:middle;
-	border-top:none;
-	border-right:1.0pt solid #CCCCCC;
-	border-bottom:none;
-	border-left:none;
-	white-space:normal;}
-.xl74
-	{font-size:10.0pt;
-	font-family:Arial, sans-serif;
-	mso-font-charset:0;
-	vertical-align:middle;
-	border-top:none;
-	border-right:none;
-	border-bottom:1.0pt solid #CCCCCC;
-	border-left:1.0pt solid #CCCCCC;
-	white-space:normal;}
-.xl75
-	{font-size:10.0pt;
-	font-family:Arial, sans-serif;
-	mso-font-charset:0;
-	vertical-align:middle;
-	border-top:none;
-	border-right:none;
-	border-bottom:1.0pt solid #CCCCCC;
-	border-left:none;
-	white-space:normal;}
-.xl76
-	{font-size:10.0pt;
-	font-family:Arial, sans-serif;
-	mso-font-charset:0;
-	vertical-align:middle;
-	border-top:none;
-	border-right:1.0pt solid #CCCCCC;
-	border-bottom:1.0pt solid #CCCCCC;
-	border-left:none;
-	white-space:normal;}
--->
-</style>
-</head>
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
 
-<body link="#0563C1" vlink="#954F72">
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            background: #f4f7fb;
+            color: #222;
+            padding: 30px;
+        }
 
+        .container {
+            max-width: 1200px;
+            margin: auto;
+        }
 
-  | FUNCTION TREE |  
--- | -- | --
-  |   |   |   |  
- 
-  |   |  
-  |   |  
-  |   |  
-  |   |  
-  |   |  
-  |   |  
-  |   |  
-  |   |  
-  |   |  
-  |   |  
-  |   |  
-  |   |   |   |   |   |   |  
-  |   |   |   |   |   |   |  
-  |   |   |   |   |   |   |  
+        header {
+            text-align: center;
+            margin-bottom: 35px;
+        }
 
+        header h1 {
+            background: #263b8f;
+            color: white;
+            padding: 18px;
+            border-radius: 10px;
+            font-size: 32px;
+            letter-spacing: 1px;
+        }
 
+        header p {
+            margin-top: 10px;
+            color: #555;
+            font-size: 17px;
+        }
 
-</body>
+        .tree {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
 
-</html>
+        .main-node {
+            background: white;
+            border: 3px solid #263b8f;
+            padding: 18px 45px;
+            border-radius: 12px;
+            font-size: 24px;
+            font-weight: bold;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            position: relative;
+        }
+
+        .vertical-line {
+            width: 3px;
+            height: 35px;
+            background: #777;
+        }
 
 # 📌 MORPHOLOGICAL CHART
 
