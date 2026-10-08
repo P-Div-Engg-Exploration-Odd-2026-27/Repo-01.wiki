@@ -241,4 +241,164 @@ The main problem is to design and develop a compact, lightweight, low-cost, and 
 # 📌 PROBLEM DEFINATION VERSION 1.3
 
 The main problem is to design and develop a low-cost, lightweight, compact, attractive, stable, and user-friendly desktop toy that can interact with a person and perform multiple controlled movements. The toy should be capable of detecting human presence using IR sensors and responding through forward and backward movement, 360° rotation, dome rotation, and arm movement using DC motors and servo motors. A microcontroller should coordinate the sensors, motors, servos, and indication system to provide smooth and reliable operation. The toy should be designed with a cylindrical body of approximately 15 cm height and 10 cm width, while keeping all components properly arranged inside the limited space. It should operate using a rechargeable battery and should provide at least one hour of operation after a full charge, with an LED/display to indicate battery status. The toy must have a balanced and stable base so that it remains steady during movement and interaction. At the same time, the design must satisfy important constraints such as limited size, low cost, lightweight construction, limited battery capacity, low power consumption, limited sensor range, motor torque, servo movement, and microcontroller resources. The system should also be safe, durable, energy-efficient, easy to operate, and capable of returning to its original state after interaction. Therefore, the overall challenge is to balance the required functions, client objectives, and design constraints to create an affordable and engaging desktop toy that provides reliable human interaction while maintaining compactness, stability, and attractive design.
+# prrrrrrrrrrrnsjn
+<html xmlns:v="urn:schemas-microsoft-com:vml"
+xmlns:o="urn:schemas-microsoft-com:office:office"
+xmlns:x="urn:schemas-microsoft-com:office:excel"
+xmlns="http://www.w3.org/TR/REC-html40">
 
+<head>
+
+<meta name=ProgId content=Excel.Sheet>
+<meta name=Generator content="Microsoft Excel 15">
+<link id=Main-File rel=Main-File
+href="file:///C:/Users/Dell/AppData/Local/Temp/msohtmlclip1/01/clip.htm">
+<link rel=File-List
+href="file:///C:/Users/Dell/AppData/Local/Temp/msohtmlclip1/01/clip_filelist.xml">
+<style>
+<!--table
+	{mso-displayed-decimal-separator:"\.";
+	mso-displayed-thousand-separator:"\,";}
+@page
+	{margin:.75in .7in .75in .7in;
+	mso-header-margin:.3in;
+	mso-footer-margin:.3in;}
+tr
+	{mso-height-source:auto;}
+col
+	{mso-width-source:auto;}
+br
+	{mso-data-placement:same-cell;}
+td
+	{padding-top:1px;
+	padding-right:1px;
+	padding-left:1px;
+	mso-ignore:padding;
+	color:black;
+	font-size:11.0pt;
+	font-weight:400;
+	font-style:normal;
+	text-decoration:none;
+	font-family:Calibri, sans-serif;
+	mso-font-charset:0;
+	mso-number-format:General;
+	text-align:general;
+	vertical-align:bottom;
+	border:none;
+	mso-background-source:auto;
+	mso-pattern:auto;
+	mso-protection:locked visible;
+	white-space:nowrap;
+	mso-rotate:0;}
+.xl63
+	{font-size:10.0pt;
+	font-family:Arial, sans-serif;
+	mso-font-charset:0;
+	text-align:center;
+	border-top:1.0pt solid #CCCCCC;
+	border-right:1.0pt solid black;
+	border-bottom:1.0pt solid black;
+	border-left:1.0pt solid #CCCCCC;
+	background:#D2F1DA;
+	mso-pattern:black none;
+	white-space:normal;}
+.xl64
+	{font-size:10.0pt;
+	font-family:Arial, sans-serif;
+	mso-font-charset:0;
+	text-align:center;
+	border-top:1.0pt solid #CCCCCC;
+	border-right:1.0pt solid #CCCCCC;
+	border-bottom:1.0pt solid black;
+	border-left:1.0pt solid #CCCCCC;
+	white-space:normal;}
+.xl65
+	{font-size:10.0pt;
+	font-family:Arial, sans-serif;
+	mso-font-charset:0;
+	text-align:center;
+	border-top:1.0pt solid #CCCCCC;
+	border-right:1.0pt solid black;
+	border-bottom:1.0pt solid black;
+	border-left:1.0pt solid black;
+	background:#8DB5F8;
+	mso-pattern:black none;
+	white-space:normal;}
+.xl66
+	{font-weight:700;
+	font-family:Arial, sans-serif;
+	mso-font-charset:0;
+	text-align:center;
+	border-top:1.0pt solid #CCCCCC;
+	border-right:1.0pt solid black;
+	border-bottom:1.0pt solid black;
+	border-left:1.0pt solid #CCCCCC;
+	background:#8DB5F8;
+	mso-pattern:black none;
+	white-space:normal;}
+.xl67
+	{font-size:10.0pt;
+	font-weight:700;
+	font-family:Arial, sans-serif;
+	mso-font-charset:0;
+	text-align:center;
+	border-top:1.0pt solid #CCCCCC;
+	border-right:1.0pt solid black;
+	border-bottom:1.0pt solid black;
+	border-left:1.0pt solid #CCCCCC;
+	background:#8DB5F8;
+	mso-pattern:black none;
+	white-space:normal;}
+.xl68
+	{font-size:10.0pt;
+	font-family:Arial, sans-serif;
+	mso-font-charset:0;
+	text-align:center;
+	border-top:1.0pt solid #CCCCCC;
+	border-right:1.0pt solid black;
+	border-bottom:1.0pt solid black;
+	border-left:1.0pt solid black;
+	background:#D8D8D8;
+	mso-pattern:black none;
+	white-space:normal;}
+.xl69
+	{font-size:10.0pt;
+	font-family:Arial, sans-serif;
+	mso-font-charset:0;
+	text-align:center;
+	border-top:1.0pt solid #CCCCCC;
+	border-right:1.0pt solid black;
+	border-bottom:1.0pt solid black;
+	border-left:1.0pt solid #CCCCCC;
+	background:#D8D8D8;
+	mso-pattern:black none;
+	white-space:normal;}
+-->
+</style>
+</head>
+
+<body link="#0563C1" vlink="#954F72">
+
+
+  |   |   |   |   |  
+-- | -- | -- | -- | -- | --
+  | Questions | Answers | Objective | Function | Constraint
+1 | what should the toy do ? | it should stand   firmly,rotate,move forward &backward and oscillate its hands |   | ******* |  
+2 | what kind of appearence should   the toy have ? | it should look attractive and   modern | ****** |   |  
+3 | what should be the size of the   toy | it should of 20 cm height and 10   cm width |   |   | ******
+4 | how much should the toy cost ? | it should be low cost \   affordable | ****** |   |  
+5 | what is the indication that the   toy has started ? | by oscillating dome, hand or LED |   | ******* |  
+6 | where do you want to keep the toy   ? | we will keep toy on desk\table |   |   | ******
+7 | how long the toy has to interact   with person? | it should interact upto 60sec |   |   | ******
+8 | how long the battery has to run ? | it should run atleast one hour   after full charge |   |   | *******
+9 | what should be weight of the toy   ? | it should be lightweight | ******* |   |  
+10 | what is the shape of the toy ? | it should be cyclinderical in   shape |   |   | *******
+11 | how is the toy charged ? | by rechargable battery |   |   | ******
+12 | How does arms and dome move ? | using dc motors |   | ****** |  
+13 | how does the body of toy move ? | In 360 degree direction by using   its two wheels with dc motor |   | ******* |  
+
+
+
+</body>
+
+</html>
