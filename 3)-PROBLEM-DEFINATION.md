@@ -401,7 +401,7 @@ Sr. No. | Identified   Constraint
 3 | Toy   must occupy limited desk space approximately 1m length and 1m width.
 4 | It should interact with person upto 60sec.
 5 |it should run at least one hour after full charge.
-6 |it should be cyclinderical in shape (20*10*5).
+6 |it should be cyclinderical in shape (20* 10 *5).
 7 |it must maid of light waight materials.
 8 |it should do 2 activities at a time.
 
@@ -525,7 +525,7 @@ Sr. No. | Established   Function
 </html>
 
 # 📌 PROBLEM DEFINATION VERSION 1.3
-   Design a desktop toy , which is compact in size(20cm*10cm),which is attractive and modern ,it should be low cost or affordable. And its Overall   dimensions should not exceed approximately 20 cm × 10 cm, Amount or price should not exceed 5000, Toy  must occupy limited desk space approximately 1m length and 1m width, interact with person upto 60sec,run at least one hour after full charge and it is cyclinderical in shape (20*10*5)it must maid of light waight materials and should do 2 activities at a time.it should move forward& backward, give started indication and detect the obstacles,rotate its cylindrical body at 360 degree, oscillate its hands and dome, produce a sound.
+   Design a desktop toy , which is compact in size(20cm*10cm),which is attractive and modern ,it should be low cost or affordable. And its Overall   dimensions should not exceed approximately 20 cm × 10 cm, Amount or price should not exceed 5000, Toy  must occupy limited desk space approximately 1m length and 1m width, interact with person upto 60sec,run at least one hour after full charge and it is cyclinderical in shape (20* 10 *5)it must maid of light waight materials and should do 2 activities at a time.it should move forward& backward, give started indication and detect the obstacles,rotate its cylindrical body at 360 degree, oscillate its hands and dome, produce a sound.
  
 
 
