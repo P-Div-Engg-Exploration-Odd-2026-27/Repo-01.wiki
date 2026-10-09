@@ -414,7 +414,7 @@ Sr. No. | Identified   Constraint
 
 # 📌 PROBLEM DEFINATION VERSION 1.2
 
-Design a desktop toy , which is compact in size(20cm*10cm),which is attractive and modern ,it should be low cost or affordable. And its Overall   dimensions should not exceed approximately 20 cm × 10 cm, Amount or price should not exceed 5000, Toy  must occupy limited desk space approximately 1m length and 1m width, interact with person upto 60sec,run at least one hour after full charge and it is cyclinderical in shape (20*10*5)it must maid of light waight materials and should do 2 activities at a time.
+Design a desktop toy , which is compact in size(20cm*10cm),which is attractive and modern ,it should be low cost or affordable. And its Overall   dimensions should not exceed approximately 20 cm × 10 cm, Amount or price should not exceed 5000, Toy  must occupy limited desk space approximately 1m length and 1m width, interact with person upto 60sec,run at least one hour after full charge and it is cyclinderical in shape (20 * 10 *5)it must maid of light waight materials and should do 2 activities at a time.
 
 # 📌 ESTABLISH FUNCTIONS
 
