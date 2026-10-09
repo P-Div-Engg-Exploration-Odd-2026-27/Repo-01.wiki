@@ -122,16 +122,3 @@ Sl. No. | Component | Qty. | Mechanical Parts | Function / Working Principle | R
 </body>
 
 </html>
-Sl. No.	Component	Qty.	Mechanical Parts	Function / Working Principle	Reference
-1	[ESP32 Development Board](https://documentation.espressif.com/)	1	Controller mounting plate	Acts as the main controller. It receives sensor inputs and controls the motors, servo, LEDs and buzzer according to the programmed sequence.	[Espressif Documentation](https://documentation.espressif.com/)
-2	[Arduino Nano](https://docs.arduino.cc/hardware/nano)	1*	Controller mounting plate	Compact microcontroller board that can be used instead of the ESP32 for controlling the robot.	[Arduino Nano](https://docs.arduino.cc/hardware/nano)
-3	HC-SR501 PIR Motion Sensor	1	Sensor mounting bracket	Detects human movement near the robot. Motion detection triggers the programmed robot response.	[HC-SR501 Reference](https://components101.com/sensors/hc-sr501-pir-sensor)
-4	Metal Gear Servo Motor	1	Servo horn, rods, gears and linkages	Drives the rotating head/dome and arm mechanism through a mechanical linkage.	[Arduino Servo Guide](https://docs.arduino.cc/learn/electronics/servo-motors/)
-5	TB6612FNG Motor Driver	2	Motor brackets and wiring supports	Controls the speed and direction of the four DC geared motors. Two motors can be controlled by each driver.	[TB6612FNG Datasheet](https://toshiba.semicon-storage.com/info/docget.jsp?did=10660)
-6	N20 Geared DC Motor	4	Wheels, axles and motor mounts	Provides wheel drive. All four motors work together for forward and backward motion, while differential control enables rotation.	[N20 Motor Reference](https://www.pololu.com/category/115/25d-metal-gearmotors)
-7	Ultrasonic / ToF Distance Sensor	1	Front sensor bracket	Measures the distance to nearby objects and helps prevent collisions.	[Sensor Reference](https://www.st.com/en/imaging-and-photonics-solutions/vl53l0x.html)
-8	Downward ToF / IR Sensor	1	Bottom sensor mount	Detects the edge of the desk and helps prevent the robot from falling.	—
-9	Rechargeable Li-ion / LiPo Battery	1	Battery holder / compartment	Provides electrical power to the controller, sensors, motor drivers and servo motor.	—
-10	5V Buck Converter / Voltage Regulator	1	Regulator mounting support	Converts the battery voltage to a regulated voltage suitable for the controller, sensors and servo.	—
-11	Power Switch	1	Switch mounting slot	Provides the main ON/OFF control for the robot.	—
-12	Buzzer / LED	1+	Buzzer and LED openings	Provides audio and visual feedback during motion detection and robot operation.	—
