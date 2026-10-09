@@ -10,9 +10,9 @@ xmlns="http://www.w3.org/TR/REC-html40">
 <meta name=ProgId content=Excel.Sheet>
 <meta name=Generator content="Microsoft Excel 15">
 <link id=Main-File rel=Main-File
-href="file:///C:/Users/Harsha/AppData/Local/Temp/msohtmlclip1/01/clip.htm">
+href="file:///C:/Users/Dell/AppData/Local/Temp/msohtmlclip1/01/clip.htm">
 <link rel=File-List
-href="file:///C:/Users/Harsha/AppData/Local/Temp/msohtmlclip1/01/clip_filelist.xml">
+href="file:///C:/Users/Dell/AppData/Local/Temp/msohtmlclip1/01/clip_filelist.xml">
 <style>
 <!--table
 	{mso-displayed-decimal-separator:"\.";
@@ -37,7 +37,7 @@ td
 	font-weight:400;
 	font-style:normal;
 	text-decoration:none;
-	font-family:"Aptos Narrow", sans-serif;
+	font-family:Calibri, sans-serif;
 	mso-font-charset:0;
 	mso-number-format:General;
 	text-align:general;
@@ -48,34 +48,15 @@ td
 	mso-protection:locked visible;
 	white-space:nowrap;
 	mso-rotate:0;}
-.xl63
-	{font-size:10.0pt;
-	font-family:Arial, sans-serif;
-	mso-font-charset:0;
-	border:1.0pt solid #CCCCCC;
-	white-space:normal;}
-.xl64
-	{font-size:10.0pt;
-	font-family:Arial, sans-serif;
-	mso-font-charset:0;
-	border-top:1.0pt solid #CCCCCC;
-	border-right:1.0pt solid black;
-	border-bottom:1.0pt solid #CCCCCC;
-	border-left:1.0pt solid #CCCCCC;
-	background:white;
-	mso-pattern:black none;
-	white-space:normal;}
 .xl65
 	{color:#4285F4;
 	font-size:12.0pt;
 	font-weight:700;
-	font-family:Calibri, sans-serif;
-	mso-font-charset:0;
 	text-align:center;
 	border-top:1.0pt solid #CCCCCC;
 	border-right:1.0pt solid black;
 	border-bottom:1.0pt solid black;
-	border-left:1.0pt solid #CCCCCC;
+	border-left:1.0pt solid black;
 	background:#FFF2CC;
 	mso-pattern:black none;
 	white-space:normal;}
@@ -94,24 +75,25 @@ td
 	mso-pattern:black none;
 	white-space:normal;}
 .xl67
-	{font-size:10.0pt;
-	font-family:Arial, sans-serif;
-	mso-font-charset:0;
-	border-top:1.0pt solid #CCCCCC;
-	border-right:1.0pt solid black;
-	border-bottom:1.0pt solid #CCCCCC;
-	border-left:1.0pt solid #CCCCCC;
-	white-space:normal;}
-.xl68
-	{font-size:12.0pt;
+	{color:#4285F4;
+	font-size:12.0pt;
 	font-weight:700;
-	font-family:Calibri, sans-serif;
-	mso-font-charset:0;
 	text-align:center;
 	border-top:1.0pt solid #CCCCCC;
 	border-right:1.0pt solid black;
 	border-bottom:1.0pt solid black;
 	border-left:1.0pt solid #CCCCCC;
+	background:#FFF2CC;
+	mso-pattern:black none;
+	white-space:normal;}
+.xl68
+	{font-size:12.0pt;
+	font-weight:700;
+	text-align:center;
+	border-top:1.0pt solid #CCCCCC;
+	border-right:1.0pt solid black;
+	border-bottom:1.0pt solid black;
+	border-left:1.0pt solid black;
 	background:#FFF2CC;
 	mso-pattern:black none;
 	white-space:normal;}
@@ -159,7 +141,7 @@ td
 	border-top:1.0pt solid #CCCCCC;
 	border-right:1.0pt solid black;
 	border-bottom:1.0pt solid black;
-	border-left:1.0pt solid #CCCCCC;
+	border-left:1.0pt solid black;
 	background:#B6D7A8;
 	mso-pattern:black none;
 	white-space:normal;}
@@ -195,7 +177,7 @@ td
 	border-top:1.0pt solid #CCCCCC;
 	border-right:1.0pt solid black;
 	border-bottom:1.0pt solid black;
-	border-left:1.0pt solid #CCCCCC;
+	border-left:1.0pt solid black;
 	background:#EAD1DC;
 	mso-pattern:black none;
 	white-space:normal;}
@@ -225,70 +207,31 @@ td
 	background:#EAD1DC;
 	mso-pattern:black none;
 	white-space:normal;}
-.xl78
-	{color:#FF9900;
-	font-size:14.0pt;
-	font-weight:700;
-	font-family:Arial, sans-serif;
-	mso-font-charset:0;
-	text-align:center;
-	border-top:1.0pt solid #CCCCCC;
-	border-right:none;
-	border-bottom:1.0pt solid black;
-	border-left:1.0pt solid #CCCCCC;
-	white-space:normal;}
-.xl79
-	{color:#FF9900;
-	font-size:14.0pt;
-	font-weight:700;
-	font-family:Arial, sans-serif;
-	mso-font-charset:0;
-	text-align:center;
-	border-top:1.0pt solid #CCCCCC;
-	border-right:none;
-	border-bottom:1.0pt solid black;
-	border-left:none;
-	white-space:normal;}
-.xl80
-	{color:#FF9900;
-	font-size:14.0pt;
-	font-weight:700;
-	font-family:Arial, sans-serif;
-	mso-font-charset:0;
-	text-align:center;
-	border-top:1.0pt solid #CCCCCC;
-	border-right:1.0pt solid #CCCCCC;
-	border-bottom:1.0pt solid black;
-	border-left:none;
-	white-space:normal;}
 -->
 </style>
 </head>
 
-<body link="#467886" vlink="#96607D">
+<body link="#0563C1" vlink="#954F72">
 
 
-  |   |   |   |   |   |   |  
--- | -- | -- | -- | -- | -- | -- | --
-  | Task 2 : Write Pugh chart for the 4 alternative   designs shown in figures |  
-  | Design Objectives | Weights | Design 1 | Design 2 | Design 3 | Design 4 |  
-  | Safety | 9 | 0 | -1 | Datum | 0 |  
-  | Ease of use | 7 | 1 | 1 | Datum | -1 |  
-  | Portability | 5 | 0 | 0 | Datum | 0 |  
-  | Use of standard parts | 6 | 0 | 0 | Datum | 0 |  
-  | Cost | 6 | 0 | -1 | Datum | 0 |  
-  | Score(+) |   | 7 | 7 | 0 | 0 |  
-  | Score (-) |   | 0 | -15 | 0 | -7 |  
-  | Total |   | 7 | -8 | 0 | -7 |  
-  |   |   |   |   |   |   |  
-  |   |   |   |   |   |   |  
-  |   |   |   |   |   |   |  
+Design   Objectives | Weights | Design 1 | Design 2 | Design 3 | Design 4
+-- | -- | -- | -- | -- | --
+Safety | 5 | 0 | 0 | DATUM | 0
+Ease of   use | 8 | 0 | 0 | DATUM | 0
+Aesthetic | 7 | 1 | 0 | DATUM | 1
+Component   space | 6 | 0 | 1 | DATUM | 1
+Cost | 7 | -1 | 0 | DATUM | 0
+Score(+) |   | 7 | 6 | 0 | 13
+Score (-) |   | -7 | 0 | 0 | 0
+Total |   | 0 | 6 | 0 | 13
+  |   |   |   |   |  
 
 
 
 </body>
 
 </html>
+
 
 
 # 📌 5.1 JUSTIFICATION FOR SCORE GIVEN
