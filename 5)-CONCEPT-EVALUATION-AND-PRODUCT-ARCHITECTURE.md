@@ -283,7 +283,7 @@ td
 	mso-protection:locked visible;
 	white-space:nowrap;
 	mso-rotate:0;}
-.xl63
+.xl65
 	{font-size:10.0pt;
 	font-family:Arial, sans-serif;
 	mso-font-charset:0;
@@ -294,7 +294,7 @@ td
 	border-bottom:1.0pt solid black;
 	border-left:1.0pt solid #CCCCCC;
 	white-space:normal;}
-.xl64
+.xl66
 	{font-size:10.0pt;
 	font-family:Arial, sans-serif;
 	mso-font-charset:0;
@@ -307,7 +307,7 @@ td
 	background:white;
 	mso-pattern:black none;
 	white-space:normal;}
-.xl65
+.xl67
 	{font-size:10.0pt;
 	font-family:Arial, sans-serif;
 	mso-font-charset:0;
@@ -320,67 +320,7 @@ td
 	background:white;
 	mso-pattern:black none;
 	white-space:normal;}
-.xl66
-	{font-size:12.0pt;
-	font-weight:700;
-	font-family:"Times New Roman", serif;
-	mso-font-charset:0;
-	text-align:center;
-	vertical-align:middle;
-	border-top:1.0pt solid black;
-	border-right:1.0pt solid black;
-	border-bottom:none;
-	border-left:1.0pt solid black;
-	white-space:normal;}
-.xl67
-	{font-size:12.0pt;
-	font-weight:700;
-	font-family:"Times New Roman", serif;
-	mso-font-charset:0;
-	text-align:center;
-	vertical-align:middle;
-	border-top:none;
-	border-right:1.0pt solid black;
-	border-bottom:none;
-	border-left:1.0pt solid black;
-	white-space:normal;}
 .xl68
-	{font-size:12.0pt;
-	font-weight:700;
-	font-family:"Times New Roman", serif;
-	mso-font-charset:0;
-	text-align:center;
-	vertical-align:middle;
-	border-top:none;
-	border-right:1.0pt solid black;
-	border-bottom:1.0pt solid black;
-	border-left:1.0pt solid black;
-	white-space:normal;}
-.xl69
-	{font-size:12.0pt;
-	font-weight:700;
-	font-family:"Times New Roman", serif;
-	mso-font-charset:0;
-	text-align:center;
-	vertical-align:middle;
-	border-top:1.0pt solid #CCCCCC;
-	border-right:1.0pt solid black;
-	border-bottom:1.0pt solid black;
-	border-left:1.0pt solid black;
-	white-space:normal;}
-.xl70
-	{font-size:12.0pt;
-	font-weight:700;
-	font-family:"Times New Roman", serif;
-	mso-font-charset:0;
-	text-align:center;
-	vertical-align:middle;
-	border-top:1.0pt solid #CCCCCC;
-	border-right:1.0pt solid black;
-	border-bottom:1.0pt solid black;
-	border-left:1.0pt solid #CCCCCC;
-	white-space:normal;}
-.xl71
 	{font-size:12.0pt;
 	font-weight:700;
 	text-align:center;
@@ -392,7 +332,7 @@ td
 	background:#FFF2CC;
 	mso-pattern:black none;
 	white-space:normal;}
-.xl72
+.xl69
 	{font-size:10.0pt;
 	font-family:Arial, sans-serif;
 	mso-font-charset:0;
@@ -402,13 +342,25 @@ td
 	border-bottom:1.0pt solid black;
 	border-left:1.0pt solid #CCCCCC;
 	white-space:normal;}
-.xl73
+.xl70
 	{font-size:10.0pt;
 	font-family:Arial, sans-serif;
 	mso-font-charset:0;
 	vertical-align:middle;
 	border-top:1.0pt solid #CCCCCC;
 	border-right:1.0pt solid #CCCCCC;
+	border-bottom:1.0pt solid black;
+	border-left:1.0pt solid #CCCCCC;
+	white-space:normal;}
+.xl71
+	{font-size:12.0pt;
+	font-weight:700;
+	font-family:"Times New Roman", serif;
+	mso-font-charset:0;
+	text-align:center;
+	vertical-align:middle;
+	border-top:1.0pt solid black;
+	border-right:1.0pt solid black;
 	border-bottom:1.0pt solid black;
 	border-left:1.0pt solid #CCCCCC;
 	white-space:normal;}
@@ -419,34 +371,36 @@ td
 <body link="#0563C1" vlink="#954F72">
 
 
-Design No. | Objective | score allocated | Justification   for the Score
--- | -- | -- | --
-1 | Safety | 0 | both datum and design 1 provides   the same safety
+Objective | score allocated | Justification   for the Score
+-- | -- | --
+Safety | 0 | both datum and design 1 provides   the same safety
 Ease of   use | 0 | both datum and design 1 both are   easy for the user to use
 Aesthetic | 1 | design 1 has more balanced shape   than the datum
 component   space | 0 | almost same components are used   in the datum and the design 1
 Cost | -1 | design 1 is more expensive than   the datum because of the use of servo motor
-2 | Safety | 0 | both datum and design 2 provides   the same safety
+Safety | 0 | both datum and design 2 provides   the same safety
 Ease of   use | 0 | both are easy to use
 Aesthetic | 0 | both has same aesthetics
 component   space | 1 | less dc motors are used as   compared to the datum
 Cost | 0 | both almost cost the same
-3 | Safety | 0 | DATUM.
+Safety | 0 | DATUM.
 Ease of   use | 0 | DATUM.
 Aesthetics | 0 | DATUM.
 component   space | 0 | DATUM.
 Cost | 0 | DATUM.
-4 | Safety | 0 | datum and design 4 provide the   same safety
+Safety | 0 | datum and design 4 provide the   same safety
 Ease of   use | 0 | both are easy to use
 Aesthetics | 1 | due to connection of better arms   ddesign 4 has more aesthetics
 component   space | 1 | better compents are used and   very less space is consumed
 Cost | 0 | both the datum and design 4   costs same
+  |   |  
 
 
 
 </body>
 
 </html>
+
 
 # 📌 5.2 SELECTED DESIGN
 
