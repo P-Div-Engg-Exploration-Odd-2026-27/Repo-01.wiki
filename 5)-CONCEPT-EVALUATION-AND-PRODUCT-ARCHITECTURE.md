@@ -235,6 +235,218 @@ Total |   | 0 | 6 | 0 | 13
 
 
 # 📌 5.1 JUSTIFICATION FOR SCORE GIVEN
+<html xmlns:v="urn:schemas-microsoft-com:vml"
+xmlns:o="urn:schemas-microsoft-com:office:office"
+xmlns:x="urn:schemas-microsoft-com:office:excel"
+xmlns="http://www.w3.org/TR/REC-html40">
+
+<head>
+
+<meta name=ProgId content=Excel.Sheet>
+<meta name=Generator content="Microsoft Excel 15">
+<link id=Main-File rel=Main-File
+href="file:///C:/Users/Dell/AppData/Local/Temp/msohtmlclip1/01/clip.htm">
+<link rel=File-List
+href="file:///C:/Users/Dell/AppData/Local/Temp/msohtmlclip1/01/clip_filelist.xml">
+<style>
+<!--table
+	{mso-displayed-decimal-separator:"\.";
+	mso-displayed-thousand-separator:"\,";}
+@page
+	{margin:.75in .7in .75in .7in;
+	mso-header-margin:.3in;
+	mso-footer-margin:.3in;}
+tr
+	{mso-height-source:auto;}
+col
+	{mso-width-source:auto;}
+br
+	{mso-data-placement:same-cell;}
+td
+	{padding-top:1px;
+	padding-right:1px;
+	padding-left:1px;
+	mso-ignore:padding;
+	color:black;
+	font-size:11.0pt;
+	font-weight:400;
+	font-style:normal;
+	text-decoration:none;
+	font-family:Calibri, sans-serif;
+	mso-font-charset:0;
+	mso-number-format:General;
+	text-align:general;
+	vertical-align:bottom;
+	border:none;
+	mso-background-source:auto;
+	mso-pattern:auto;
+	mso-protection:locked visible;
+	white-space:nowrap;
+	mso-rotate:0;}
+.xl63
+	{font-size:10.0pt;
+	font-family:Arial, sans-serif;
+	mso-font-charset:0;
+	text-align:center;
+	vertical-align:middle;
+	border-top:1.0pt solid #CCCCCC;
+	border-right:1.0pt solid black;
+	border-bottom:1.0pt solid black;
+	border-left:1.0pt solid #CCCCCC;
+	white-space:normal;}
+.xl64
+	{font-size:10.0pt;
+	font-family:Arial, sans-serif;
+	mso-font-charset:0;
+	text-align:center;
+	vertical-align:middle;
+	border-top:1.0pt solid #CCCCCC;
+	border-right:1.0pt solid black;
+	border-bottom:1.0pt solid #CCCCCC;
+	border-left:1.0pt solid #CCCCCC;
+	background:white;
+	mso-pattern:black none;
+	white-space:normal;}
+.xl65
+	{font-size:10.0pt;
+	font-family:Arial, sans-serif;
+	mso-font-charset:0;
+	text-align:center;
+	vertical-align:middle;
+	border-top:1.0pt solid #CCCCCC;
+	border-right:1.0pt solid black;
+	border-bottom:1.0pt solid black;
+	border-left:1.0pt solid #CCCCCC;
+	background:white;
+	mso-pattern:black none;
+	white-space:normal;}
+.xl66
+	{font-size:12.0pt;
+	font-weight:700;
+	font-family:"Times New Roman", serif;
+	mso-font-charset:0;
+	text-align:center;
+	vertical-align:middle;
+	border-top:1.0pt solid black;
+	border-right:1.0pt solid black;
+	border-bottom:none;
+	border-left:1.0pt solid black;
+	white-space:normal;}
+.xl67
+	{font-size:12.0pt;
+	font-weight:700;
+	font-family:"Times New Roman", serif;
+	mso-font-charset:0;
+	text-align:center;
+	vertical-align:middle;
+	border-top:none;
+	border-right:1.0pt solid black;
+	border-bottom:none;
+	border-left:1.0pt solid black;
+	white-space:normal;}
+.xl68
+	{font-size:12.0pt;
+	font-weight:700;
+	font-family:"Times New Roman", serif;
+	mso-font-charset:0;
+	text-align:center;
+	vertical-align:middle;
+	border-top:none;
+	border-right:1.0pt solid black;
+	border-bottom:1.0pt solid black;
+	border-left:1.0pt solid black;
+	white-space:normal;}
+.xl69
+	{font-size:12.0pt;
+	font-weight:700;
+	font-family:"Times New Roman", serif;
+	mso-font-charset:0;
+	text-align:center;
+	vertical-align:middle;
+	border-top:1.0pt solid #CCCCCC;
+	border-right:1.0pt solid black;
+	border-bottom:1.0pt solid black;
+	border-left:1.0pt solid black;
+	white-space:normal;}
+.xl70
+	{font-size:12.0pt;
+	font-weight:700;
+	font-family:"Times New Roman", serif;
+	mso-font-charset:0;
+	text-align:center;
+	vertical-align:middle;
+	border-top:1.0pt solid #CCCCCC;
+	border-right:1.0pt solid black;
+	border-bottom:1.0pt solid black;
+	border-left:1.0pt solid #CCCCCC;
+	white-space:normal;}
+.xl71
+	{font-size:12.0pt;
+	font-weight:700;
+	text-align:center;
+	vertical-align:middle;
+	border-top:1.0pt solid #CCCCCC;
+	border-right:1.0pt solid black;
+	border-bottom:1.0pt solid black;
+	border-left:1.0pt solid #CCCCCC;
+	background:#FFF2CC;
+	mso-pattern:black none;
+	white-space:normal;}
+.xl72
+	{font-size:10.0pt;
+	font-family:Arial, sans-serif;
+	mso-font-charset:0;
+	vertical-align:middle;
+	border-top:1.0pt solid #CCCCCC;
+	border-right:1.0pt solid black;
+	border-bottom:1.0pt solid black;
+	border-left:1.0pt solid #CCCCCC;
+	white-space:normal;}
+.xl73
+	{font-size:10.0pt;
+	font-family:Arial, sans-serif;
+	mso-font-charset:0;
+	vertical-align:middle;
+	border-top:1.0pt solid #CCCCCC;
+	border-right:1.0pt solid #CCCCCC;
+	border-bottom:1.0pt solid black;
+	border-left:1.0pt solid #CCCCCC;
+	white-space:normal;}
+-->
+</style>
+</head>
+
+<body link="#0563C1" vlink="#954F72">
+
+
+Design No. | Objective | score allocated | Justification   for the Score
+-- | -- | -- | --
+1 | Safety | 0 | both datum and design 1 provides   the same safety
+Ease of   use | 0 | both datum and design 1 both are   easy for the user to use
+Aesthetic | 1 | design 1 has more balanced shape   than the datum
+component   space | 0 | almost same components are used   in the datum and the design 1
+Cost | -1 | design 1 is more expensive than   the datum because of the use of servo motor
+2 | Safety | 0 | both datum and design 2 provides   the same safety
+Ease of   use | 0 | both are easy to use
+Aesthetic | 0 | both has same aesthetics
+component   space | 1 | less dc motors are used as   compared to the datum
+Cost | 0 | both almost cost the same
+3 | Safety | 0 | DATUM.
+Ease of   use | 0 | DATUM.
+Aesthetics | 0 | DATUM.
+component   space | 0 | DATUM.
+Cost | 0 | DATUM.
+4 | Safety | 0 | datum and design 4 provide the   same safety
+Ease of   use | 0 | both are easy to use
+Aesthetics | 1 | due to connection of better arms   ddesign 4 has more aesthetics
+component   space | 1 | better compents are used and   very less space is consumed
+Cost | 0 | both the datum and design 4   costs same
+
+
+
+</body>
+
+</html>
 
 # 📌 5.2 SELECTED DESIGN
 
