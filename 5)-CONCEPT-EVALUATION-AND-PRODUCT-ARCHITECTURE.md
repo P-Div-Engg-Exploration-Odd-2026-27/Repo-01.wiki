@@ -439,14 +439,15 @@ Cost | 0 | DATUM.
 4 | Safety | 0 | datum and design 4 provide the   same safety
 Ease of   use | 0 | both are easy to use
 Aesthetics | 1 | due to connection of better arms   ddesign 4 has more aesthetics
-component   space | 1 | better compents are used and very   less space is consumed
-Cost | 0 | both the datum and design 4 costs   same
+component   space | 1 | better compents are used and   very less space is consumed
+Cost | 0 | both the datum and design 4   costs same
 
 
 
 </body>
 
 </html>
+
 
 
 # 📌 5.2 SELECTED DESIGN
