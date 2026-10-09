@@ -357,3 +357,289 @@ The main problem is to design and develop a compact, lightweight, low-cost, and 
 # 📌 PROBLEM DEFINATION VERSION 1.3
 
 The main problem is to design and develop a low-cost, lightweight, compact, attractive, stable, and user-friendly desktop toy that can interact with a person and perform multiple controlled movements. The toy should be capable of detecting human presence using IR sensors and responding through forward and backward movement, 360° rotation, dome rotation, and arm movement using DC motors and servo motors. A microcontroller should coordinate the sensors, motors, servos, and indication system to provide smooth and reliable operation. The toy should be designed with a cylindrical body of approximately 15 cm height and 10 cm width, while keeping all components properly arranged inside the limited space. It should operate using a rechargeable battery and should provide at least one hour of operation after a full charge, with an LED/display to indicate battery status. The toy must have a balanced and stable base so that it remains steady during movement and interaction. At the same time, the design must satisfy important constraints such as limited size, low cost, lightweight construction, limited battery capacity, low power consumption, limited sensor range, motor torque, servo movement, and microcontroller resources. The system should also be safe, durable, energy-efficient, easy to operate, and capable of returning to its original state after interaction. Therefore, the overall challenge is to balance the required functions, client objectives, and design constraints to create an affordable and engaging desktop toy that provides reliable human interaction while maintaining compactness, stability, and attractive design.
+
+
+
+
+
+
+
+
+
+#####3extra
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Identified Constraints | Desktop Robot Toy</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            background-color: #f4f7fb;
+            color: #263238;
+            line-height: 1.6;
+            padding: 30px 15px;
+        }
+
+        .container {
+            max-width: 1100px;
+            margin: 0 auto;
+            background-color: #ffffff;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+        }
+
+        header {
+            text-align: center;
+            margin-bottom: 25px;
+            padding-bottom: 20px;
+            border-bottom: 3px solid #1565c0;
+        }
+
+        header h1 {
+            color: #0d47a1;
+            font-size: 30px;
+            margin-bottom: 10px;
+        }
+
+        header p {
+            color: #546e7a;
+            font-size: 16px;
+        }
+
+        .project-info {
+            background-color: #eaf3ff;
+            border-left: 5px solid #1565c0;
+            padding: 15px;
+            margin-bottom: 25px;
+            border-radius: 5px;
+        }
+
+        .project-info h2 {
+            font-size: 19px;
+            color: #0d47a1;
+            margin-bottom: 5px;
+        }
+
+        .table-wrapper {
+            width: 100%;
+            overflow-x: auto;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 10px;
+        }
+
+        thead {
+            background-color: #1565c0;
+            color: #ffffff;
+        }
+
+        th,
+        td {
+            padding: 13px 15px;
+            text-align: left;
+            border: 1px solid #dce3ea;
+        }
+
+        th {
+            font-size: 15px;
+            text-transform: uppercase;
+            letter-spacing: 0.4px;
+        }
+
+        th:first-child,
+        td:first-child {
+            text-align: center;
+            width: 90px;
+        }
+
+        tbody tr:nth-child(even) {
+            background-color: #f0f5fb;
+        }
+
+        tbody tr:hover {
+            background-color: #dcecff;
+            transition: background-color 0.2s ease;
+        }
+
+        .total {
+            margin-top: 20px;
+            padding: 12px;
+            background-color: #e8f5e9;
+            border-radius: 6px;
+            color: #2e7d32;
+            font-weight: bold;
+            text-align: center;
+        }
+
+        footer {
+            text-align: center;
+            margin-top: 25px;
+            padding-top: 15px;
+            border-top: 1px solid #dce3ea;
+            color: #607d8b;
+            font-size: 14px;
+        }
+
+        @media (max-width: 600px) {
+            body {
+                padding: 15px 8px;
+            }
+
+            .container {
+                padding: 15px;
+            }
+
+            header h1 {
+                font-size: 23px;
+            }
+
+            th,
+            td {
+                padding: 10px;
+                font-size: 13px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+
+        <header>
+            <h1>Identified Constraints</h1>
+            <p>Desktop Robot Toy Design and Development</p>
+        </header>
+
+        <section class="project-info">
+            <h2>Project Overview</h2>
+            <p>
+                This project focuses on designing and developing a compact,
+                cylindrical desktop robot toy. The design considers movement,
+                stability, power consumption, component size, safety, cost,
+                and control system requirements.
+            </p>
+        </section>
+
+        <div class="table-wrapper">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Sr. No.</th>
+                        <th>Identified Constraint</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+                    <tr>
+                        <td>1</td>
+                        <td>Movement must be stable, controlled and safe.</td>
+                    </tr>
+                    <tr>
+                        <td>2</td>
+                        <td>Design should be simple and attractive without increasing cost.</td>
+                    </tr>
+                    <tr>
+                        <td>3</td>
+                        <td>Overall dimensions should not exceed approximately 15 cm × 10 cm.</td>
+                    </tr>
+                    <tr>
+                        <td>4</td>
+                        <td>Components and construction must remain within a limited budget.</td>
+                    </tr>
+                    <tr>
+                        <td>5</td>
+                        <td>Indication system should be simple and consume low power.</td>
+                    </tr>
+                    <tr>
+                        <td>6</td>
+                        <td>Toy must occupy limited desk space and have a stable base.</td>
+                    </tr>
+                    <tr>
+                        <td>7</td>
+                        <td>Interaction should be limited to the required time.</td>
+                    </tr>
+                    <tr>
+                        <td>8</td>
+                        <td>Battery size, voltage and capacity are limited.</td>
+                    </tr>
+                    <tr>
+                        <td>9</td>
+                        <td>Power consumption must be low enough to achieve the required operating time.</td>
+                    </tr>
+                    <tr>
+                        <td>10</td>
+                        <td>Heavy components should be avoided.</td>
+                    </tr>
+                    <tr>
+                        <td>11</td>
+                        <td>All internal components must fit inside the cylindrical body.</td>
+                    </tr>
+                    <tr>
+                        <td>12</td>
+                        <td>Control system should be simple and user-friendly.</td>
+                    </tr>
+                    <tr>
+                        <td>13</td>
+                        <td>Charging system must be safe and compatible with the battery.</td>
+                    </tr>
+                    <tr>
+                        <td>14</td>
+                        <td>Base must be strong, balanced and compact.</td>
+                    </tr>
+                    <tr>
+                        <td>15</td>
+                        <td>Microcontroller has limited pins, processing capability and power consumption.</td>
+                    </tr>
+                    <tr>
+                        <td>16</td>
+                        <td>Motors and servos must have sufficient accuracy and torque.</td>
+                    </tr>
+                    <tr>
+                        <td>17</td>
+                        <td>Display must fit within the limited size and consume low power.</td>
+                    </tr>
+                    <tr>
+                        <td>18</td>
+                        <td>Servo size, angle, torque and power consumption are limited.</td>
+                    </tr>
+                    <tr>
+                        <td>19</td>
+                        <td>Motors must fit inside the toy and provide sufficient torque without excessive power consumption.</td>
+                    </tr>
+                    <tr>
+                        <td>20</td>
+                        <td>Sensor range and detection accuracy are limited.</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <div class="total">
+            Total Identified Constraints: 20
+        </div>
+
+        <footer>
+            <p>Desktop Robot Toy Project | Design Constraints</p>
+        </footer>
+
+    </div>
+
+</body>
+</html>
+```
