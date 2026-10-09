@@ -396,26 +396,15 @@ td
 
 Sr. No. | Identified   Constraint
 -- | --
-1 | Movement   must be stable, controlled and safe.
-2 | Design   should be simple and attractive without increasing cost.
-3 | Overall   dimensions should not exceed approximately 15 cm × 10 cm.
-4 | Components   and construction must remain within a limited budget.
-5 | Indication   system should be simple and consume low power.
-6 | Toy   must occupy limited desk space and have a stable base.
-7 | Interaction   should be limited to the required time.
-8 | Battery   size, voltage and capacity are limited.
-9 | Power   consumption must be low enough to achieve the required operating time.
-10 | Heavy   components should be avoided.
-11 | All   internal components must fit inside the cylindrical body.
-12 | Control   system should be simple and user-friendly.
-13 | Charging   system must be safe and compatible with the battery.
-14 | Base   must be strong, balanced and compact.
-15 | Microcontroller   has limited pins, processing capability and power consumption.
-16 | Motors   and servos must have sufficient accuracy and torque.
-17 | Display   must fit within the limited size and consume low power.
-18 | Servo   size, angle, torque and power consumption are limited.
-19 | Motors   must fit inside the toy and provide sufficient torque without excessive power   consumption.
-20 | Sensor   range and detection accuracy are limited.
+1 | Overall   dimensions should not exceed approximately 20 cm × 10 cm.
+2 | Amount or price should not exceed 5000.
+3 | Toy   must occupy limited desk space approximately 1m length and 1m width.
+4 | It should interact with person upto 60sec.
+5 |it should run at least one hour after full charge.
+6 |it should be cyclinderical in shape (20*10*5).
+7 |it must maid of light waight materials.
+8 |it should do 2 activities at a time.
+
 
 
 
@@ -425,7 +414,7 @@ Sr. No. | Identified   Constraint
 
 # 📌 PROBLEM DEFINATION VERSION 1.2
 
-The main problem is to design and develop a compact, lightweight, low-cost, and stable desktop toy while working within several practical constraints. The toy must fit within approximately 15 cm in height and 10 cm in width, so all electronic and mechanical components must be arranged efficiently inside its cylindrical body. The total cost must remain affordable, and the toy should use low-power components to achieve at least one hour of operation from a rechargeable battery. The weight must be kept low without reducing the strength and stability of the toy. The design should provide a balanced base so that the toy does not fall during forward, backward, or rotational movement. Motors and servo motors must be small enough to fit inside the body while providing sufficient torque for movement of the wheels, dome, and arms. The IR sensors must detect a person reliably despite their limited sensing range, and the microcontroller must control all sensors, motors, and servos within its available pins and processing capacity. The charging system must be safe, and the LED/display used for battery indication should consume minimum power and fit within the limited space. The toy should also operate safely, smoothly, and reliably without excessive heating or battery drain. Therefore, the challenge is to balance size, cost, weight, stability, power consumption, component limitations, safety, and functionality while maintaining an attractive and user-friendly design.
+Design a desktop toy , which is compact in size(20cm*10cm),which is attractive and modern ,it should be low cost or affordable. And its Overall   dimensions should not exceed approximately 20 cm × 10 cm, Amount or price should not exceed 5000, Toy  must occupy limited desk space approximately 1m length and 1m width, interact with person upto 60sec,run at least one hour after full charge and it is cyclinderical in shape (20*10*5)it must maid of light waight materials and should do 2 activities at a time.
 
 # 📌 ESTABLISH FUNCTIONS
 
@@ -522,26 +511,12 @@ td
 
 Sr. No. | Established   Function
 -- | --
-1 | Provide   stable standing, forward/backward movement, rotation and hand movement
-2 | Provide   an attractive and modern appearance
-3 | Maintain   a compact desktop size
-4 | Use   economical components and construction
-5 | Provide   startup/status indication
-6 | Provide   a stable desktop structure
-7 | Provide   human–toy interaction for the required duration
-8 | Provide   battery-powered operation
-9 | Provide   efficient battery operation
-10 | Maintain   a lightweight structure
-11 | Provide   a cylindrical body to house components
-12 | Provide   simple and user-friendly control
-13 | Provide   rechargeable power capability
-14 | Provide   a balanced and stable base
-15 | Control   sensors, motors, servos and other electronic components
-16 | Return   the toy's dome, arms and movement system to the initial position
-17 | Display   or indicate the battery status
-18 | Move   and oscillate the arms using servo motors
-19 | Drive   the toy forward and backward
-20 | Detect   human presence and trigger interaction
+1 | it should move forward& backward.
+2 | it should give started indication.
+3 | it should detect the obstacles.
+4 | rotate its cylindrical body at 360 degree.
+5 | oscillate its hands and dome.
+6 | produce a sound.
 
 
 
@@ -550,8 +525,9 @@ Sr. No. | Established   Function
 </html>
 
 # 📌 PROBLEM DEFINATION VERSION 1.3
+   Design a desktop toy , which is compact in size(20cm*10cm),which is attractive and modern ,it should be low cost or affordable. And its Overall   dimensions should not exceed approximately 20 cm × 10 cm, Amount or price should not exceed 5000, Toy  must occupy limited desk space approximately 1m length and 1m width, interact with person upto 60sec,run at least one hour after full charge and it is cyclinderical in shape (20*10*5)it must maid of light waight materials and should do 2 activities at a time.it should move forward& backward, give started indication and detect the obstacles,rotate its cylindrical body at 360 degree, oscillate its hands and dome, produce a sound.
+ 
 
-The main problem is to design and develop a low-cost, lightweight, compact, attractive, stable, and user-friendly desktop toy that can interact with a person and perform multiple controlled movements. The toy should be capable of detecting human presence using IR sensors and responding through forward and backward movement, 360° rotation, dome rotation, and arm movement using DC motors and servo motors. A microcontroller should coordinate the sensors, motors, servos, and indication system to provide smooth and reliable operation. The toy should be designed with a cylindrical body of approximately 15 cm height and 10 cm width, while keeping all components properly arranged inside the limited space. It should operate using a rechargeable battery and should provide at least one hour of operation after a full charge, with an LED/display to indicate battery status. The toy must have a balanced and stable base so that it remains steady during movement and interaction. At the same time, the design must satisfy important constraints such as limited size, low cost, lightweight construction, limited battery capacity, low power consumption, limited sensor range, motor torque, servo movement, and microcontroller resources. The system should also be safe, durable, energy-efficient, easy to operate, and capable of returning to its original state after interaction. Therefore, the overall challenge is to balance the required functions, client objectives, and design constraints to create an affordable and engaging desktop toy that provides reliable human interaction while maintaining compactness, stability, and attractive design.
 
 
 
