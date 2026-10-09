@@ -431,28 +431,123 @@ The main problem is to design and develop a compact, lightweight, low-cost, and 
 
 ## Establishing Functions
 
-| Sr. No. | Question / Requirement | Answer | Established Function |
-|---:|---|---|---|
-| 1 | What should the toy do? | Stand firmly, rotate, move forward & backward and oscillate its hands | Provide stable standing, forward/backward movement, rotation and hand movement |
-| 2 | What kind of appearance should the toy have? | Attractive and modern | Provide an attractive and modern appearance |
-| 3 | What should be the size of the toy? | 15 cm height and 10 cm width | Maintain a compact desktop size |
-| 4 | How much should the toy cost? | Low-cost / affordable | Use economical components and construction |
-| 5 | What indicates that the toy has started? | Dome, hand or LED | Provide startup/status indication |
-| 6 | Where do you want to keep the toy? | On a desk | Provide a stable desktop structure |
-| 7 | How long should the toy interact with a person? | 1–2 minutes | Provide human–toy interaction for the required duration |
-| 8 | On which source should the toy operate? | Battery | Provide battery-powered operation |
-| 9 | How long should the battery run? | At least 1 hour after full charge | Provide efficient battery operation |
-| 10 | What should be the weight of the toy? | Lightweight | Maintain a lightweight structure |
-| 11 | What is the shape of the toy? | Cylindrical | Provide a cylindrical body to house components |
-| 12 | How should the toy be controlled? | Easy to use | Provide simple and user-friendly control |
-| 13 | How is the toy charged? | Rechargeable battery | Provide rechargeable power capability |
-| 14 | How is the toy kept stable? | Balanced base | Provide a balanced and stable base |
-| 15 | How is the toy controlled? | Using microcontroller | Control sensors, motors, servos and other electronic components |
-| 16 | How does it return to its original state? | By controlling motors and servos | Return the toy's dome, arms and movement system to the initial position |
-| 17 | How does the toy indicate its battery level? | LED screen | Display or indicate the battery status |
-| 18 | How do the arms move? | Using servo motors | Move and oscillate the arms using servo motors |
-| 19 | How does it move forward and backward? | Using DC motors | Drive the toy forward and backward |
-| 20 | How does the toy detect a person? | Using IR sensors | Detect human presence and trigger interaction |
+<html xmlns:v="urn:schemas-microsoft-com:vml"
+xmlns:o="urn:schemas-microsoft-com:office:office"
+xmlns:x="urn:schemas-microsoft-com:office:excel"
+xmlns="http://www.w3.org/TR/REC-html40">
+
+<head>
+
+<meta name=ProgId content=Excel.Sheet>
+<meta name=Generator content="Microsoft Excel 15">
+<link id=Main-File rel=Main-File
+href="file:///C:/Users/Dell/AppData/Local/Temp/msohtmlclip1/01/clip.htm">
+<link rel=File-List
+href="file:///C:/Users/Dell/AppData/Local/Temp/msohtmlclip1/01/clip_filelist.xml">
+<style>
+<!--table
+	{mso-displayed-decimal-separator:"\.";
+	mso-displayed-thousand-separator:"\,";}
+@page
+	{margin:.75in .7in .75in .7in;
+	mso-header-margin:.3in;
+	mso-footer-margin:.3in;}
+tr
+	{mso-height-source:auto;}
+col
+	{mso-width-source:auto;}
+br
+	{mso-data-placement:same-cell;}
+td
+	{padding-top:1px;
+	padding-right:1px;
+	padding-left:1px;
+	mso-ignore:padding;
+	color:black;
+	font-size:11.0pt;
+	font-weight:400;
+	font-style:normal;
+	text-decoration:none;
+	font-family:Calibri, sans-serif;
+	mso-font-charset:0;
+	mso-number-format:General;
+	text-align:general;
+	vertical-align:bottom;
+	border:none;
+	mso-background-source:auto;
+	mso-pattern:auto;
+	mso-protection:locked visible;
+	white-space:nowrap;
+	mso-rotate:0;}
+.xl65
+	{color:#1F2328;
+	font-size:10.0pt;
+	font-weight:600;
+	font-family:"Segoe UI", sans-serif;
+	mso-font-charset:0;
+	text-align:center;
+	vertical-align:middle;
+	border:1.0pt solid #D1D9E0;
+	background:white;
+	mso-pattern:black none;
+	white-space:normal;}
+.xl66
+	{color:#1F2328;
+	font-size:10.0pt;
+	font-family:"Segoe UI", sans-serif;
+	mso-font-charset:0;
+	text-align:center;
+	vertical-align:middle;
+	border:1.0pt solid #D1D9E0;
+	background:white;
+	mso-pattern:black none;
+	white-space:normal;}
+.xl67
+	{color:#1F2328;
+	font-size:10.0pt;
+	font-family:"Segoe UI", sans-serif;
+	mso-font-charset:0;
+	text-align:center;
+	vertical-align:middle;
+	border:1.0pt solid #D1D9E0;
+	background:#F6F8FA;
+	mso-pattern:black none;
+	white-space:normal;}
+-->
+</style>
+</head>
+
+<body link="#0563C1" vlink="#954F72">
+
+
+Sr. No. | Established   Function
+-- | --
+1 | Provide   stable standing, forward/backward movement, rotation and hand movement
+2 | Provide   an attractive and modern appearance
+3 | Maintain   a compact desktop size
+4 | Use   economical components and construction
+5 | Provide   startup/status indication
+6 | Provide   a stable desktop structure
+7 | Provide   human–toy interaction for the required duration
+8 | Provide   battery-powered operation
+9 | Provide   efficient battery operation
+10 | Maintain   a lightweight structure
+11 | Provide   a cylindrical body to house components
+12 | Provide   simple and user-friendly control
+13 | Provide   rechargeable power capability
+14 | Provide   a balanced and stable base
+15 | Control   sensors, motors, servos and other electronic components
+16 | Return   the toy's dome, arms and movement system to the initial position
+17 | Display   or indicate the battery status
+18 | Move   and oscillate the arms using servo motors
+19 | Drive   the toy forward and backward
+20 | Detect   human presence and trigger interaction
+
+
+
+</body>
+
+</html>
 
 # 📌 PROBLEM DEFINATION VERSION 1.3
 
