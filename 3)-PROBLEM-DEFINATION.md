@@ -301,28 +301,121 @@ td
 
 # 📌 3.4 IDENTIFYING CONSTRAINTS
 
-| Sr. No. | Question / Requirement | Answer | Identified Constraint |
-|---:|---|---|---|
-| 1 | What should the toy do? | Stand firmly, rotate, move forward & backward, and oscillate hands | Movement must be stable, controlled and safe. |
-| 2 | What kind of appearance should the toy have? | Attractive and modern | Design should be simple and attractive without increasing cost. |
-| 3 | What should be the size of the toy? | 15 cm height and 10 cm width | Overall dimensions should not exceed approximately 15 cm × 10 cm. |
-| 4 | How much should the toy cost? | Low-cost / affordable | Components and construction must remain within a limited budget. |
-| 5 | What indicates that the toy has started? | Dome, hand or LED | Indication system should be simple and consume low power. |
-| 6 | Where do you want to keep the toy? | On a desk | Toy must occupy limited desk space and have a stable base. |
-| 7 | How long should the toy interact with a person? | 1–2 minutes | Interaction should be limited to the required time. |
-| 8 | On which source should the toy operate? | Battery | Battery size, voltage and capacity are limited. |
-| 9 | How long should the battery run? | At least 1 hour after full charge | Power consumption must be low enough to achieve the required operating time. |
-| 10 | What should be the weight of the toy? | Lightweight | Heavy components should be avoided. |
-| 11 | What is the shape of the toy? | Cylindrical | All internal components must fit inside the cylindrical body. |
-| 12 | How should the toy be controlled? | Easy to use | Control system should be simple and user-friendly. |
-| 13 | How is the toy charged? | Rechargeable battery | Charging system must be safe and compatible with the battery. |
-| 14 | How is the toy kept stable? | Balanced base | Base must be strong, balanced and compact. |
-| 15 | How is the toy controlled? | Using microcontroller | Microcontroller has limited pins, processing capability and power consumption. |
-| 16 | How does it return to its original state? | By controlling motors and servos | Motors and servos must have sufficient accuracy and torque. |
-| 17 | How does the toy indicate its battery level? | LED screen | Display must fit within the limited size and consume low power. |
-| 18 | How do the arms move? | Using servo motors | Servo size, angle, torque and power consumption are limited. |
-| 19 | How does it move forward and backward? | Using DC motors | Motors must fit inside the toy and provide sufficient torque without excessive power consumption. |
-| 20 | How does the toy detect a person? | Using IR sensors | Sensor range and detection accuracy are limited. |
+<html xmlns:v="urn:schemas-microsoft-com:vml"
+xmlns:o="urn:schemas-microsoft-com:office:office"
+xmlns:x="urn:schemas-microsoft-com:office:excel"
+xmlns="http://www.w3.org/TR/REC-html40">
+
+<head>
+
+<meta name=ProgId content=Excel.Sheet>
+<meta name=Generator content="Microsoft Excel 15">
+<link id=Main-File rel=Main-File
+href="file:///C:/Users/Dell/AppData/Local/Temp/msohtmlclip1/01/clip.htm">
+<link rel=File-List
+href="file:///C:/Users/Dell/AppData/Local/Temp/msohtmlclip1/01/clip_filelist.xml">
+<style>
+<!--table
+	{mso-displayed-decimal-separator:"\.";
+	mso-displayed-thousand-separator:"\,";}
+@page
+	{margin:.75in .7in .75in .7in;
+	mso-header-margin:.3in;
+	mso-footer-margin:.3in;}
+tr
+	{mso-height-source:auto;}
+col
+	{mso-width-source:auto;}
+br
+	{mso-data-placement:same-cell;}
+td
+	{padding-top:1px;
+	padding-right:1px;
+	padding-left:1px;
+	mso-ignore:padding;
+	color:black;
+	font-size:11.0pt;
+	font-weight:400;
+	font-style:normal;
+	text-decoration:none;
+	font-family:Calibri, sans-serif;
+	mso-font-charset:0;
+	mso-number-format:General;
+	text-align:general;
+	vertical-align:bottom;
+	border:none;
+	mso-background-source:auto;
+	mso-pattern:auto;
+	mso-protection:locked visible;
+	white-space:nowrap;
+	mso-rotate:0;}
+.xl63
+	{color:#1F2328;
+	font-size:10.0pt;
+	font-weight:600;
+	font-family:"Segoe UI", sans-serif;
+	mso-font-charset:0;
+	text-align:center;
+	vertical-align:middle;
+	border:1.0pt solid #D1D9E0;
+	background:white;
+	mso-pattern:black none;
+	white-space:normal;}
+.xl64
+	{color:#1F2328;
+	font-size:10.0pt;
+	font-family:"Segoe UI", sans-serif;
+	mso-font-charset:0;
+	text-align:center;
+	vertical-align:middle;
+	border:1.0pt solid #D1D9E0;
+	background:white;
+	mso-pattern:black none;
+	white-space:normal;}
+.xl65
+	{color:#1F2328;
+	font-size:10.0pt;
+	font-family:"Segoe UI", sans-serif;
+	mso-font-charset:0;
+	text-align:center;
+	vertical-align:middle;
+	border:1.0pt solid #D1D9E0;
+	background:#F6F8FA;
+	mso-pattern:black none;
+	white-space:normal;}
+-->
+</style>
+</head>
+
+<body link="#0563C1" vlink="#954F72">
+
+
+Sr. No. | Answer | Identified   Constraint
+-- | -- | --
+1 | Stand   firmly, rotate, move forward & backward, and oscillate hands | Movement   must be stable, controlled and safe.
+2 | Attractive   and modern | Design   should be simple and attractive without increasing cost.
+3 | 15   cm height and 10 cm width | Overall   dimensions should not exceed approximately 15 cm × 10 cm.
+4 | Low-cost   / affordable | Components   and construction must remain within a limited budget.
+5 | Dome,   hand or LED | Indication   system should be simple and consume low power.
+6 | On   a desk | Toy   must occupy limited desk space and have a stable base.
+7 | 1–2   minutes | Interaction   should be limited to the required time.
+8 | Battery | Battery   size, voltage and capacity are limited.
+9 | At   least 1 hour after full charge | Power   consumption must be low enough to achieve the required operating time.
+10 | Lightweight | Heavy   components should be avoided.
+11 | Cylindrical | All   internal components must fit inside the cylindrical body.
+12 | Easy   to use | Control   system should be simple and user-friendly.
+13 | Rechargeable   battery | Charging   system must be safe and compatible with the battery.
+14 | Balanced   base | Base   must be strong, balanced and compact.
+15 | Using   microcontroller | Microcontroller   has limited pins, processing capability and power consumption.
+16 | By   controlling motors and servos | Motors   and servos must have sufficient accuracy and torque.
+17 | LED   screen | Display   must fit within the limited size and consume low power.
+18 | Using   servo motors | Servo   size, angle, torque and power consumption are limited.
+
+
+
+</body>
+
+</html>
 
 # 📌 PROBLEM DEFINATION VERSION 1.2
 
