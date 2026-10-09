@@ -349,7 +349,7 @@ td
 	mso-protection:locked visible;
 	white-space:nowrap;
 	mso-rotate:0;}
-.xl65
+.xl63
 	{color:#1F2328;
 	font-size:10.0pt;
 	font-weight:600;
@@ -361,20 +361,7 @@ td
 	background:white;
 	mso-pattern:black none;
 	white-space:normal;}
-.xl66
-	{color:#1F2328;
-	font-size:10.0pt;
-	font-family:"Segoe UI", sans-serif;
-	mso-font-charset:0;
-	text-align:right;
-	vertical-align:middle;
-	border:1.0pt solid #D1D9E0;
-	background:white;
-	mso-pattern:black none;
-	white-space:normal;
-	padding-right:12px;
-	mso-char-indent-count:1;}
-.xl67
+.xl64
 	{color:#1F2328;
 	font-size:10.0pt;
 	font-family:"Segoe UI", sans-serif;
@@ -387,20 +374,7 @@ td
 	white-space:normal;
 	padding-left:12px;
 	mso-char-indent-count:1;}
-.xl68
-	{color:#1F2328;
-	font-size:10.0pt;
-	font-family:"Segoe UI", sans-serif;
-	mso-font-charset:0;
-	text-align:right;
-	vertical-align:middle;
-	border:1.0pt solid #D1D9E0;
-	background:#F6F8FA;
-	mso-pattern:black none;
-	white-space:normal;
-	padding-right:12px;
-	mso-char-indent-count:1;}
-.xl69
+.xl65
 	{color:#1F2328;
 	font-size:10.0pt;
 	font-family:"Segoe UI", sans-serif;
@@ -413,28 +387,6 @@ td
 	white-space:normal;
 	padding-left:12px;
 	mso-char-indent-count:1;}
-.xl70
-	{color:#1F2328;
-	font-size:10.0pt;
-	font-family:"Segoe UI", sans-serif;
-	mso-font-charset:0;
-	text-align:center;
-	vertical-align:middle;
-	border:1.0pt solid #D1D9E0;
-	background:white;
-	mso-pattern:black none;
-	white-space:normal;}
-.xl71
-	{color:#1F2328;
-	font-size:10.0pt;
-	font-family:"Segoe UI", sans-serif;
-	mso-font-charset:0;
-	text-align:center;
-	vertical-align:middle;
-	border:1.0pt solid #D1D9E0;
-	background:#F6F8FA;
-	mso-pattern:black none;
-	white-space:normal;}
 -->
 </style>
 </head>
@@ -442,35 +394,34 @@ td
 <body link="#0563C1" vlink="#954F72">
 
 
-Sr. No. | Answer | Identified   Constraint
--- | -- | --
-1 | Stand   firmly, rotate, move forward & backward, and oscillate hands | Movement   must be stable, controlled and safe.
-2 | Attractive   and modern | Design   should be simple and attractive without increasing cost.
-3 | 15   cm height and 10 cm width | Overall   dimensions should not exceed approximately 15 cm × 10 cm.
-4 | Low-cost   / affordable | Components   and construction must remain within a limited budget.
-5 | Dome,   hand or LED | Indication   system should be simple and consume low power.
-6 | On   a desk | Toy   must occupy limited desk space and have a stable base.
-7 | 1–2   minutes | Interaction   should be limited to the required time.
-8 | Battery | Battery   size, voltage and capacity are limited.
-9 | At   least 1 hour after full charge | Power   consumption must be low enough to achieve the required operating time.
-10 | Lightweight | Heavy   components should be avoided.
-11 | Cylindrical | All   internal components must fit inside the cylindrical body.
-12 | Easy   to use | Control   system should be simple and user-friendly.
-13 | Rechargeable   battery | Charging   system must be safe and compatible with the battery.
-14 | Balanced   base | Base   must be strong, balanced and compact.
-15 | Using   microcontroller | Microcontroller   has limited pins, processing capability and power consumption.
-16 | By   controlling motors and servos | Motors   and servos must have sufficient accuracy and torque.
-17 | LED   screen | Display   must fit within the limited size and consume low power.
-18 | Using   servo motors | Servo   size, angle, torque and power consumption are limited.
-19 | Using   DC motors | Motors   must fit inside the toy and provide sufficient torque without excessive power   consumption.
-20 | Using   IR sensors | Sensor   range and detection accuracy are limited.
+Sr. No. | Identified   Constraint
+-- | --
+1 | Movement   must be stable, controlled and safe.
+2 | Design   should be simple and attractive without increasing cost.
+3 | Overall   dimensions should not exceed approximately 15 cm × 10 cm.
+4 | Components   and construction must remain within a limited budget.
+5 | Indication   system should be simple and consume low power.
+6 | Toy   must occupy limited desk space and have a stable base.
+7 | Interaction   should be limited to the required time.
+8 | Battery   size, voltage and capacity are limited.
+9 | Power   consumption must be low enough to achieve the required operating time.
+10 | Heavy   components should be avoided.
+11 | All   internal components must fit inside the cylindrical body.
+12 | Control   system should be simple and user-friendly.
+13 | Charging   system must be safe and compatible with the battery.
+14 | Base   must be strong, balanced and compact.
+15 | Microcontroller   has limited pins, processing capability and power consumption.
+16 | Motors   and servos must have sufficient accuracy and torque.
+17 | Display   must fit within the limited size and consume low power.
+18 | Servo   size, angle, torque and power consumption are limited.
+19 | Motors   must fit inside the toy and provide sufficient torque without excessive power   consumption.
+20 | Sensor   range and detection accuracy are limited.
 
 
 
 </body>
 
 </html>
-
 
 # 📌 PROBLEM DEFINATION VERSION 1.2
 
