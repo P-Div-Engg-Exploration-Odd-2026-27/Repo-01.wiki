@@ -278,8 +278,8 @@ td
 
   | Questions | Answers | Objective | Function | Constraint
 -- | -- | -- | -- | -- | --
-1 | what should the toy do ? | it should stand   firmly,rotate,move forward &backward and oscillate its hands |   | ******* |  
-2 | what kind of appearence should   the toy have ? | it should look attractive and   modern |   |   | *******
+1 | what should the toy do ? | it should rotate, move forward &backward and oscillate its hands& dome |   | ******* |  
+2 | what kind of appearance should   the toy have ? | it should look attractive and   modern |*****   |   | 
 3 | what should be the size of the   toy | it should of 20 cm height and 10   cm width |   |   | ******
 4 | how much should the toy cost ? | it should be low cost \   affordable |   |   | *******
 5 | what is the indication that the   toy has started ? | by oscillating dome, hand or LED |   | ******* |  
