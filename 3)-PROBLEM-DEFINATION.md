@@ -1,6 +1,6 @@
 
 #  📌NEED STATEMENT
-The proposed desktop toy is designed to address this need by creating an interactive and responsive companion for users. The toy should be able to detect nearby human movement and respond through coordinated movements of its head, arms, and body. It should be capable of moving forward, backward, and rotating in different directions, including 360-degree movement, using a compact wheel-based mechanism. The head and arms should also provide movement to make the toy appear more expressive and engaging.
+The proposed desktop toy is designed to address this need by creating an interactive and responsive companion for users. The toy should be able to detect nearby human movement and respond through coordinated movements of its head, arms, and body. It should be capable of moving forward, backward, and rotating its body in 360 degree. The head and arms should also oscillates to make the toy appear more expressive and engaging.
 
 # 📌 3.1 QUESTION AND ANSWER
 
