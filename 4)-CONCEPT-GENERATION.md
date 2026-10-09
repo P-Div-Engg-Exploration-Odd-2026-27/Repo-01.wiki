@@ -226,3 +226,15 @@ TEAM-1 | Functions from User Perspective | Functions from Designer   perspective
 <img width="405" height="422" alt="image" src="https://github.com/user-attachments/assets/1723db55-fbc7-427a-9b5c-414a4264af64" />
 
 
+# 📌 DESIGN - 2
+
+<img width="1077" height="1280" alt="image" src="https://github.com/user-attachments/assets/ec025f25-5142-4b93-b47c-c7d539bb1d3f" />
+
+# 📌 DESIGN - 3
+
+<img width="900" height="1600" alt="image" src="https://github.com/user-attachments/assets/fff760ec-c299-4641-900c-277781cbf4fd" />
+
+ # 📌 DESIGN - 4
+<img width="1367" height="1600" alt="image" src="https://github.com/user-attachments/assets/627881d5-7703-4b7d-ad92-df60094474ed" />
+
+
