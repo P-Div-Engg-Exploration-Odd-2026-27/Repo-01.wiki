@@ -301,28 +301,29 @@ td
 
 # 📌 3.4 IDENTIFYING CONSTRAINTS
 
-| Sr. No.| Identified Constraint |
+| Sr. No. | Question / Requirement | Answer | Identified Constraint |
 |---:|---|---|---|
-| 1 | Movement must be stable, controlled and safe. |
-| 2 | Design should be simple and attractive without increasing cost. |
-| 3 | Overall dimensions should not exceed approximately 15 cm × 10 cm. |
-| 4 | Components and construction must remain within a limited budget. |
-| 5 | Indication system should be simple and consume low power. |
-| 6 | Toy must occupy limited desk space and have a stable base. |
-| 7 | Interaction should be limited to the required time. |
-| 8 | Battery size, voltage and capacity are limited. |
-| 9 | Power consumption must be low enough to achieve the required operating time. |
-| 10 | Heavy components should be avoided. |
-| 11 | All internal components must fit inside the cylindrical body. |
-| 12 | Control system should be simple and user-friendly. |
-| 13 | Charging system must be safe and compatible with the battery. |
-| 14 | Base must be strong, balanced and compact. |
-| 15 | Microcontroller has limited pins, processing capability and power consumption. |
-| 16 | Motors and servos must have sufficient accuracy and torque. |
-| 17 | Display must fit within the limited size and consume low power. |
-| 18 | Servo size, angle, torque and power consumption are limited. |
-| 19 | Motors must fit inside the toy and provide sufficient torque without excessive power consumption. |
-| 20 | Sensor range and detection accuracy are limited. |
+| 1 | What should the toy do? | Stand firmly, rotate, move forward & backward, and oscillate hands | Movement must be stable, controlled and safe. |
+| 2 | What kind of appearance should the toy have? | Attractive and modern | Design should be simple and attractive without increasing cost. |
+| 3 | What should be the size of the toy? | 15 cm height and 10 cm width | Overall dimensions should not exceed approximately 15 cm × 10 cm. |
+| 4 | How much should the toy cost? | Low-cost / affordable | Components and construction must remain within a limited budget. |
+| 5 | What indicates that the toy has started? | Dome, hand or LED | Indication system should be simple and consume low power. |
+| 6 | Where do you want to keep the toy? | On a desk | Toy must occupy limited desk space and have a stable base. |
+| 7 | How long should the toy interact with a person? | 1–2 minutes | Interaction should be limited to the required time. |
+| 8 | On which source should the toy operate? | Battery | Battery size, voltage and capacity are limited. |
+| 9 | How long should the battery run? | At least 1 hour after full charge | Power consumption must be low enough to achieve the required operating time. |
+| 10 | What should be the weight of the toy? | Lightweight | Heavy components should be avoided. |
+| 11 | What is the shape of the toy? | Cylindrical | All internal components must fit inside the cylindrical body. |
+| 12 | How should the toy be controlled? | Easy to use | Control system should be simple and user-friendly. |
+| 13 | How is the toy charged? | Rechargeable battery | Charging system must be safe and compatible with the battery. |
+| 14 | How is the toy kept stable? | Balanced base | Base must be strong, balanced and compact. |
+| 15 | How is the toy controlled? | Using microcontroller | Microcontroller has limited pins, processing capability and power consumption. |
+| 16 | How does it return to its original state? | By controlling motors and servos | Motors and servos must have sufficient accuracy and torque. |
+| 17 | How does the toy indicate its battery level? | LED screen | Display must fit within the limited size and consume low power. |
+| 18 | How do the arms move? | Using servo motors | Servo size, angle, torque and power consumption are limited. |
+| 19 | How does it move forward and backward? | Using DC motors | Motors must fit inside the toy and provide sufficient torque without excessive power consumption. |
+| 20 | How does the toy detect a person? | Using IR sensors | Sensor range and detection accuracy are limited. |
+
 # 📌 PROBLEM DEFINATION VERSION 1.2
 
 The main problem is to design and develop a compact, lightweight, low-cost, and stable desktop toy while working within several practical constraints. The toy must fit within approximately 15 cm in height and 10 cm in width, so all electronic and mechanical components must be arranged efficiently inside its cylindrical body. The total cost must remain affordable, and the toy should use low-power components to achieve at least one hour of operation from a rechargeable battery. The weight must be kept low without reducing the strength and stability of the toy. The design should provide a balanced base so that the toy does not fall during forward, backward, or rotational movement. Motors and servo motors must be small enough to fit inside the body while providing sufficient torque for movement of the wheels, dome, and arms. The IR sensors must detect a person reliably despite their limited sensing range, and the microcontroller must control all sensors, motors, and servos within its available pins and processing capacity. The charging system must be safe, and the LED/display used for battery indication should consume minimum power and fit within the limited space. The toy should also operate safely, smoothly, and reliably without excessive heating or battery drain. Therefore, the challenge is to balance size, cost, weight, stability, power consumption, component limitations, safety, and functionality while maintaining an attractive and user-friendly design.
