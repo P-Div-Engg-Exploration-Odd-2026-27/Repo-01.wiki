@@ -349,7 +349,7 @@ td
 	mso-protection:locked visible;
 	white-space:nowrap;
 	mso-rotate:0;}
-.xl63
+.xl65
 	{color:#1F2328;
 	font-size:10.0pt;
 	font-weight:600;
@@ -361,7 +361,59 @@ td
 	background:white;
 	mso-pattern:black none;
 	white-space:normal;}
-.xl64
+.xl66
+	{color:#1F2328;
+	font-size:10.0pt;
+	font-family:"Segoe UI", sans-serif;
+	mso-font-charset:0;
+	text-align:right;
+	vertical-align:middle;
+	border:1.0pt solid #D1D9E0;
+	background:white;
+	mso-pattern:black none;
+	white-space:normal;
+	padding-right:12px;
+	mso-char-indent-count:1;}
+.xl67
+	{color:#1F2328;
+	font-size:10.0pt;
+	font-family:"Segoe UI", sans-serif;
+	mso-font-charset:0;
+	text-align:left;
+	vertical-align:middle;
+	border:1.0pt solid #D1D9E0;
+	background:white;
+	mso-pattern:black none;
+	white-space:normal;
+	padding-left:12px;
+	mso-char-indent-count:1;}
+.xl68
+	{color:#1F2328;
+	font-size:10.0pt;
+	font-family:"Segoe UI", sans-serif;
+	mso-font-charset:0;
+	text-align:right;
+	vertical-align:middle;
+	border:1.0pt solid #D1D9E0;
+	background:#F6F8FA;
+	mso-pattern:black none;
+	white-space:normal;
+	padding-right:12px;
+	mso-char-indent-count:1;}
+.xl69
+	{color:#1F2328;
+	font-size:10.0pt;
+	font-family:"Segoe UI", sans-serif;
+	mso-font-charset:0;
+	text-align:left;
+	vertical-align:middle;
+	border:1.0pt solid #D1D9E0;
+	background:#F6F8FA;
+	mso-pattern:black none;
+	white-space:normal;
+	padding-left:12px;
+	mso-char-indent-count:1;}
+.xl70
 	{color:#1F2328;
 	font-size:10.0pt;
 	font-family:"Segoe UI", sans-serif;
@@ -372,7 +424,7 @@ td
 	background:white;
 	mso-pattern:black none;
 	white-space:normal;}
-.xl65
+.xl71
 	{color:#1F2328;
 	font-size:10.0pt;
 	font-family:"Segoe UI", sans-serif;
@@ -410,12 +462,15 @@ Sr. No. | Answer | Identified   Constraint
 16 | By   controlling motors and servos | Motors   and servos must have sufficient accuracy and torque.
 17 | LED   screen | Display   must fit within the limited size and consume low power.
 18 | Using   servo motors | Servo   size, angle, torque and power consumption are limited.
+19 | Using   DC motors | Motors   must fit inside the toy and provide sufficient torque without excessive power   consumption.
+20 | Using   IR sensors | Sensor   range and detection accuracy are limited.
 
 
 
 </body>
 
 </html>
+
 
 # 📌 PROBLEM DEFINATION VERSION 1.2
 
