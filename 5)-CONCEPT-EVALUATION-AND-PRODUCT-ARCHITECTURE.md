@@ -359,30 +359,6 @@ td
 .xl71
 	{font-size:12.0pt;
 	font-weight:700;
-	font-family:"Times New Roman", serif;
-	mso-font-charset:0;
-	text-align:center;
-	vertical-align:middle;
-	border-top:1.0pt solid #CCCCCC;
-	border-right:1.0pt solid black;
-	border-bottom:1.0pt solid black;
-	border-left:1.0pt solid black;
-	white-space:normal;}
-.xl72
-	{font-size:12.0pt;
-	font-weight:700;
-	font-family:"Times New Roman", serif;
-	mso-font-charset:0;
-	text-align:center;
-	vertical-align:middle;
-	border-top:1.0pt solid #CCCCCC;
-	border-right:1.0pt solid black;
-	border-bottom:1.0pt solid black;
-	border-left:1.0pt solid #CCCCCC;
-	white-space:normal;}
-.xl73
-	{font-size:12.0pt;
-	font-weight:700;
 	text-align:center;
 	vertical-align:middle;
 	border-top:1.0pt solid #CCCCCC;
@@ -392,7 +368,7 @@ td
 	background:#FFF2CC;
 	mso-pattern:black none;
 	white-space:normal;}
-.xl74
+.xl72
 	{font-size:10.0pt;
 	font-family:Arial, sans-serif;
 	mso-font-charset:0;
@@ -402,13 +378,34 @@ td
 	border-bottom:1.0pt solid black;
 	border-left:1.0pt solid #CCCCCC;
 	white-space:normal;}
-.xl75
+.xl73
 	{font-size:10.0pt;
 	font-family:Arial, sans-serif;
 	mso-font-charset:0;
 	vertical-align:middle;
 	border-top:1.0pt solid #CCCCCC;
 	border-right:1.0pt solid #CCCCCC;
+	border-bottom:1.0pt solid black;
+	border-left:1.0pt solid #CCCCCC;
+	white-space:normal;}
+.xl74
+	{font-size:12.0pt;
+	font-weight:700;
+	font-family:"Times New Roman", serif;
+	mso-font-charset:0;
+	text-align:center;
+	vertical-align:middle;
+	border:1.0pt solid black;
+	white-space:normal;}
+.xl75
+	{font-size:12.0pt;
+	font-weight:700;
+	font-family:"Times New Roman", serif;
+	mso-font-charset:0;
+	text-align:center;
+	vertical-align:middle;
+	border-top:1.0pt solid black;
+	border-right:1.0pt solid black;
 	border-bottom:1.0pt solid black;
 	border-left:1.0pt solid #CCCCCC;
 	white-space:normal;}
@@ -419,7 +416,7 @@ td
 <body link="#0563C1" vlink="#954F72">
 
 
-Design No. | Objective | score allocated | Justification   for the Score
+Design   No. | Objective | score allocated | Justification   for the Score
 -- | -- | -- | --
 1 | Safety | 0 | both datum and design 1 provides   the same safety
 Ease of   use | 0 | both datum and design 1 both are   easy for the user to use
