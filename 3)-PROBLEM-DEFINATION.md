@@ -298,14 +298,143 @@ td
 
 </html>
 
-# 📌 3.4 IDENTIFYING Objectives
-|S.No.| Identified objectives|
+# 📌 3.4 IDENTIFIYING OBJRCTIVES
+<html xmlns:v="urn:schemas-microsoft-com:vml"
+xmlns:o="urn:schemas-microsoft-com:office:office"
+xmlns:x="urn:schemas-microsoft-com:office:excel"
+xmlns="http://www.w3.org/TR/REC-html40">
 
-|1. |It should be attractive and modern|
-|2. |It should be portable|
+<head>
+
+<meta name=ProgId content=Excel.Sheet>
+<meta name=Generator content="Microsoft Excel 15">
+<link id=Main-File rel=Main-File
+href="file:///C:/Users/Dell/AppData/Local/Temp/msohtmlclip1/01/clip.htm">
+<link rel=File-List
+href="file:///C:/Users/Dell/AppData/Local/Temp/msohtmlclip1/01/clip_filelist.xml">
+<style>
+<!--table
+	{mso-displayed-decimal-separator:"\.";
+	mso-displayed-thousand-separator:"\,";}
+@page
+	{margin:.75in .7in .75in .7in;
+	mso-header-margin:.3in;
+	mso-footer-margin:.3in;}
+tr
+	{mso-height-source:auto;}
+col
+	{mso-width-source:auto;}
+br<html xmlns:v="urn:schemas-microsoft-com:vml"
+xmlns:o="urn:schemas-microsoft-com:office:office"
+xmlns:x="urn:schemas-microsoft-com:office:excel"
+xmlns="http://www.w3.org/TR/REC-html40">
+
+<head>
+
+<meta name=ProgId content=Excel.Sheet>
+<meta name=Generator content="Microsoft Excel 15">
+<link id=Main-File rel=Main-File
+href="file:///C:/Users/Dell/AppData/Local/Temp/msohtmlclip1/01/clip.htm">
+<link rel=File-List
+href="file:///C:/Users/Dell/AppData/Local/Temp/msohtmlclip1/01/clip_filelist.xml">
+<style>
+<!--table
+	{mso-displayed-decimal-separator:"\.";
+	mso-displayed-thousand-separator:"\,";}
+@page
+	{margin:.75in .7in .75in .7in;
+	mso-header-margin:.3in;
+	mso-footer-margin:.3in;}
+tr
+	{mso-height-source:auto;}
+col
+	{mso-width-source:auto;}
+br
+	{mso-data-placement:same-cell;}
+td
+	{padding-top:1px;
+	padding-right:1px;
+	padding-left:1px;
+	mso-ignore:padding;
+	color:black;
+	font-size:11.0pt;
+	font-weight:400;
+	font-style:normal;
+	text-decoration:none;
+	font-family:Calibri, sans-serif;
+	mso-font-charset:0;
+	mso-number-format:General;
+	text-align:general;
+	vertical-align:bottom;
+	border:none;
+	mso-background-source:auto;
+	mso-pattern:auto;
+	mso-protection:locked visible;
+	white-space:nowrap;
+	mso-rotate:0;}
+.xl63
+	{color:#1F2328;
+	font-size:10.0pt;
+	font-weight:600;
+	font-family:"Segoe UI", sans-serif;
+	mso-font-charset:0;
+	text-align:center;
+	vertical-align:middle;
+	border:1.0pt solid #D1D9E0;
+	background:white;
+	mso-pattern:black none;
+	white-space:normal;}
+.xl64
+	{color:#1F2328;
+	font-size:10.0pt;
+	font-family:"Segoe UI", sans-serif;
+	mso-font-charset:0;
+	text-align:left;
+	vertical-align:middle;
+	border:1.0pt solid #D1D9E0;
+	background:white;
+	mso-pattern:black none;
+	white-space:normal;
+	padding-left:12px;
+	mso-char-indent-count:1;}
+.xl65
+	{color:#1F2328;
+	font-size:10.0pt;
+	font-family:"Segoe UI", sans-serif;
+	mso-font-charset:0;
+	text-align:left;
+	vertical-align:middle;
+	border:1.0pt solid #D1D9E0;
+	background:#F6F8FA;
+	mso-pattern:black none;
+	white-space:normal;
+	padding-left:12px;
+	mso-char-indent-count:1;}
+-->
+</style>
+</head>
+
+<body link="#0563C1" vlink="#954F72">
+
+
+Sr. No. | Identified Objectives
+-- | --
+1 |It should look attractive and   modern.
+2 |It should be low cost /affordable.
+3 |It should be lightweight.
+4 |Toy should stable.
+
+</body>
+
+</html>
+
+
+
 
 # 📌 PROBLEM DEFINATION VERSION 1.1
-Design a desktop toy , which is attractive and modern and also it should portable.
+
+
+Design a desktop toy , which is attractive, modern and  it should  be portable ,light weight and stable.
 
 
 # 📌 3.4 IDENTIFYING CONSTRAINTS
@@ -335,7 +464,235 @@ tr
 	{mso-height-source:auto;}
 col
 	{mso-width-source:auto;}
+br<html xmlns:v="urn:schemas-microsoft-com:vml"
+xmlns:o="urn:schemas-microsoft-com:office:office"
+xmlns:x="urn:schemas-microsoft-com:office:excel"
+xmlns="http://www.w3.org/TR/REC-html40">
+
+<head>
+
+<meta name=ProgId content=Excel.Sheet>
+<meta name=Generator content="Microsoft Excel 15">
+<link id=Main-File rel=Main-File
+href="file:///C:/Users/Dell/AppData/Local/Temp/msohtmlclip1/01/clip.htm">
+<link rel=File-List
+href="file:///C:/Users/Dell/AppData/Local/Temp/msohtmlclip1/01/clip_filelist.xml">
+<style>
+<!--table
+	{mso-displayed-decimal-separator:"\.";
+	mso-displayed-thousand-separator:"\,";}
+@page
+	{margin:.75in .7in .75in .7in;
+	mso-header-margin:.3in;
+	mso-footer-margin:.3in;}
+tr
+	{mso-height-source:auto;}
+col
+	{mso-width-source:auto;}
 br
+	{mso-data-placement:same-cell;}
+td
+	{padding-top:1px;
+	padding-right:1px;
+	padding-left:1px;
+	mso-ignore:padding;
+	color:black;
+	font-size:11.0pt;
+	font-weight:400;
+	font-style:normal;
+	text-decoration:none;
+	font-family:Calibri, sans-serif;
+	mso-font-charset:0;
+	mso-number-format:General;
+	text-align:general;
+	vertical-align:bottom;
+	border:none;
+	mso-background-source:auto;
+	mso-pattern:auto;
+	mso-protection:locked visible;
+	white-space:nowrap;
+	mso-rotate:0;}
+.xl63
+	{color:#1F2328;
+	font-size:10.0pt;
+	font-weight:600;
+	font-family:"Segoe UI", sans-serif;
+	mso-font-charset:0;
+	text-align:center;
+	vertical-align:middle;
+	border:1.0pt solid #D1D9E0;
+	background:white;
+	mso-pattern:black none;
+	white-space:normal;}
+.xl64
+	{color:#1F2328;
+	font-size:10.0pt;
+	font-family:"Segoe UI", sans-serif;
+	mso-font-charset:0;
+	text-align:left;
+	vertical-align:middle;
+	border:1.0pt solid #D1D9E0;
+	background:white;
+	mso-pattern:black none;
+	white-space:normal;
+	padding-left:12px;
+	mso-char-indent-count:1;}
+.xl65
+	{color:#1F2328;
+	font-size:10.0pt;
+	font-family:"Segoe UI", sans-serif;
+	mso-font-charset:0;
+	text-align:left;
+	vertical-align:middle;
+	border:1.0pt solid #D1D9E0;
+	background:#F6F8FA;
+	mso-pattern:black none;
+	white-space:normal;
+	padding-left:12px;
+	mso-char-indent-count:1;}
+-->
+</style>
+</head>
+
+<body link="#0563C1" vlink="#954F72">
+
+
+Sr. No. | Identified   Constraint
+-- | --
+1 | Overall   dimensions should not exceed approximately 20 cm × 10 cm.
+2 | Toy   must occupy limited desk space approximately 1m length and 1m width.
+3 | It should interact with person upto 60sec.
+4 |it should run at least one hour after full charge.
+5 |it should be cyclinderical in shape (20cm* 10cm *5cm).
+6 |it should do 2 activities at a time.
+
+
+
+
+</body>
+
+</html>
+
+# 📌 PROBLEM DEFINATION VERSION 1.2
+
+Design a desktop toy , which is compact in size(20cm*10cm),which is attractive and modern ,it should be low cost or affordable. And its Overall   dimensions should not exceed approximately 20 cm × 10 cm, Toy  must occupy limited desk space approximately 1m length and 1m width, interact with person upto 60sec,run at least one hour after full charge and it is cyclinderical in shape (20cm * 10cm *5cm) and should do 2 activities at a time.
+
+# 📌 ESTABLISH FUNCTIONS
+
+## Establishing Functions
+
+<html xmlns:v="urn:schemas-microsoft-com:vml"
+xmlns:o="urn:schemas-microsoft-com:office:office"
+xmlns:x="urn:schemas-microsoft-com:office:excel"
+xmlns="http://www.w3.org/TR/REC-html40">
+
+<head>
+
+<meta name=ProgId content=Excel.Sheet>
+<meta name=Generator content="Microsoft Excel 15">
+<link id=Main-File rel=Main-File
+href="file:///C:/Users/Dell/AppData/Local/Temp/msohtmlclip1/01/clip.htm">
+<link rel=File-List
+href="file:///C:/Users/Dell/AppData/Local/Temp/msohtmlclip1/01/clip_filelist.xml">
+<style>
+<!--table
+	{mso-displayed-decimal-separator:"\.";
+	mso-displayed-thousand-separator:"\,";}
+@page
+	{margin:.75in .7in .75in .7in;
+	mso-header-margin:.3in;
+	mso-footer-margin:.3in;}
+tr
+	{mso-height-source:auto;}
+col
+	{mso-width-source:auto;}
+br
+	{mso-data-placement:same-cell;}
+td
+	{padding-top:1px;
+	padding-right:1px;
+	padding-left:1px;
+	mso-ignore:padding;
+	color:black;
+	font-size:11.0pt;
+	font-weight:400;
+	font-style:normal;
+	text-decoration:none;
+	font-family:Calibri, sans-serif;
+	mso-font-charset:0;
+	mso-number-format:General;
+	text-align:general;
+	vertical-align:bottom;
+	border:none;
+	mso-background-source:auto;
+	mso-pattern:auto;
+	mso-protection:locked visible;
+	white-space:nowrap;
+	mso-rotate:0;}
+.xl65
+	{color:#1F2328;
+	font-size:10.0pt;
+	font-weight:600;
+	font-family:"Segoe UI", sans-serif;
+	mso-font-charset:0;
+	text-align:center;
+	vertical-align:middle;
+	border:1.0pt solid #D1D9E0;
+	background:white;
+	mso-pattern:black none;
+	white-space:normal;}
+.xl66
+	{color:#1F2328;
+	font-size:10.0pt;
+	font-family:"Segoe UI", sans-serif;
+	mso-font-charset:0;
+	text-align:center;
+	vertical-align:middle;
+	border:1.0pt solid #D1D9E0;
+	background:white;
+	mso-pattern:black none;
+	white-space:normal;}
+.xl67
+	{color:#1F2328;
+	font-size:10.0pt;
+	font-family:"Segoe UI", sans-serif;
+	mso-font-charset:0;
+	text-align:center;
+	vertical-align:middle;
+	border:1.0pt solid #D1D9E0;
+	background:#F6F8FA;
+	mso-pattern:black none;
+	white-space:normal;}
+-->
+</style>
+</head>
+
+<body link="#0563C1" vlink="#954F72">
+
+
+Sr. No. | Established   Function
+-- | --
+1 | it should move forward& backward.
+2 | it should give started indication.
+3 | it should detect the obstacles.
+4 | rotate its cylindrical body at 360 degree.
+5 | oscillate its hands and dome.
+6 | produce a sound.
+
+
+
+</body>
+
+</html>
+
+# 📌 PROBLEM DEFINATION VERSION 1.3
+   Design a desktop toy , which is compact in size(20cm*10cm),which is attractive and modern ,it should be low cost or affordable. And its Overall   dimensions should not exceed approximately 20 cm × 10 cm, Toy  must occupy limited desk space approximately 1m length and 1m width, interact with person upto 60sec,run at least one hour after full charge and it is cyclinderical in shape (20cm* 10cm *5cm) and should do 2 activities at a time.it should move forward& backward, give started indication and detect the obstacles,rotate its cylindrical body at 360 degree, oscillate its hands and dome, produce a sound.
+ 
+
+
+
+
+
 	{mso-data-placement:same-cell;}
 td
 	{padding-top:1px;
