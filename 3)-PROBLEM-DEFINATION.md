@@ -278,15 +278,15 @@ td
 
   | Questions | Answers | Objective | Function | Constraint
 -- | -- | -- | -- | -- | --
-1 | what should the toy do ? | it should rotate, move forward &backward and oscillate its hands& dome |   | ******* |  
+1 | what should the toy do ? | its cylindrical body should rotate, move forward &backward and oscillate its hands& dome |   | ******* |  
 2 | what kind of appearance should   the toy have ? | it should look attractive and   modern |*****   |   | 
 3 | what should be the size of the   toy | it should of 20 cm height and 10   cm width |   |   | ******
-4 | how much should the toy cost ? | it should be low cost \   affordable |   |   | *******
+4 | how much should the toy cost ? | it should be low cost /affordable (Rs.5000) |   |   | *******
 5 | what is the indication that the   toy has started ? | by oscillating dome, hand or LED |   | ******* |  
-6 | where do you want to keep the   toy ? | we will keep toy on desk\table |   |   | ******
+6 | where do you want to keep the   toy ? | we will keep toy on desk\table(1m * 1m) |   |   | ******
 7 | how long the toy has to interact   with person? | it should interact upto 60sec |   |   | ******
 8 | how long the battery has to run   ? | it should run atleast one hour   after full charge |   |   | *******
-9 | what should be weight of the toy   ? | it should be lightweight | ******* |   |  
+9 | what should be weight of the toy   ? | it should be lightweight(600g-1000g)| ******* |   |  
 10 | what is the shape of the toy ? | it should be cyclinderical in   shape |   |   | *******
 11 | how is the toy charged ? | by rechargable battery |   |   | ******
 12 | How does arms and dome move ? | using dc motors |   | ****** |  
@@ -401,8 +401,8 @@ Sr. No. | Identified   Constraint
 3 | Toy   must occupy limited desk space approximately 1m length and 1m width.
 4 | It should interact with person upto 60sec.
 5 |it should run at least one hour after full charge.
-6 |it should be cyclinderical in shape (20* 10 *5).
-7 |it must maid of light waight materials.
+6 |it should be cyclinderical in shape (20cm* 10cm *5cm).
+7 |it must maid of light waight materials(up to 1000g).
 8 |it should do 2 activities at a time.
 
 
@@ -414,7 +414,7 @@ Sr. No. | Identified   Constraint
 
 # 📌 PROBLEM DEFINATION VERSION 1.2
 
-Design a desktop toy , which is compact in size(20cm*10cm),which is attractive and modern ,it should be low cost or affordable. And its Overall   dimensions should not exceed approximately 20 cm × 10 cm, Amount or price should not exceed 5000, Toy  must occupy limited desk space approximately 1m length and 1m width, interact with person upto 60sec,run at least one hour after full charge and it is cyclinderical in shape (20 * 10 *5)it must maid of light waight materials and should do 2 activities at a time.
+Design a desktop toy , which is compact in size(20cm*10cm),which is attractive and modern ,it should be low cost or affordable. And its Overall   dimensions should not exceed approximately 20 cm × 10 cm, Amount or price should not exceed 5000, Toy  must occupy limited desk space approximately 1m length and 1m width, interact with person upto 60sec,run at least one hour after full charge and it is cyclinderical in shape (20cm * 10cm *5cm)it must maid of light waight materials(1000g) and should do 2 activities at a time.
 
 # 📌 ESTABLISH FUNCTIONS
 
@@ -525,7 +525,7 @@ Sr. No. | Established   Function
 </html>
 
 # 📌 PROBLEM DEFINATION VERSION 1.3
-   Design a desktop toy , which is compact in size(20cm*10cm),which is attractive and modern ,it should be low cost or affordable. And its Overall   dimensions should not exceed approximately 20 cm × 10 cm, Amount or price should not exceed 5000, Toy  must occupy limited desk space approximately 1m length and 1m width, interact with person upto 60sec,run at least one hour after full charge and it is cyclinderical in shape (20* 10 *5)it must maid of light waight materials and should do 2 activities at a time.it should move forward& backward, give started indication and detect the obstacles,rotate its cylindrical body at 360 degree, oscillate its hands and dome, produce a sound.
+   Design a desktop toy , which is compact in size(20cm*10cm),which is attractive and modern ,it should be low cost or affordable. And its Overall   dimensions should not exceed approximately 20 cm × 10 cm, Amount or price should not exceed 5000, Toy  must occupy limited desk space approximately 1m length and 1m width, interact with person upto 60sec,run at least one hour after full charge and it is cyclinderical in shape (20cm* 10cm *5cm)it must maid of light waight materials(1000g) and should do 2 activities at a time.it should move forward& backward, give started indication and detect the obstacles,rotate its cylindrical body at 360 degree, oscillate its hands and dome, produce a sound.
  
 
 
