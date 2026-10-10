@@ -185,39 +185,7 @@ TEAM-1 | Functions from User Perspective | Functions from Designer   perspective
 
 <html>
 <body>
-<!--StartFragment--><google-sheets-html-origin><style type="text/css"><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--></style>
-operates on battery | Interaction due to sensor
--- | --
-Easy to start and stop | toy should move forward&backward,rotates its body in 360 degree
-Indication that the toy has started | oscillate its hand and dome in 180 degree
-hold the battery securely | It should be able to stand on the desk firmly
-Easy to charge | runs on battery
-easily placed on desk | Toy should have speed limit for movemenet
-moves forward and backward | Toy should stop the motor after the movement is completed
-oscillates its hand and dome in 180degree | Display a visual starting indication using LED
-rotates its body 360 degree | Should be able to balance its body
-easy for user to operate | Should perform repeated movement cycle
 
-<!--EndFragment-->
-</body>
-<html>
-<body>
-<!--StartFragment--><google-sheets-html-origin><style type="text/css"><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--></style>
-operates on battery | Interaction due to sensor
--- | --
-Easy to start and stop | toy should move forward&backward,rotates its body in 360 degree
-Indication that the toy has started | oscillate its hand and dome in 180 degree
-hold the battery securely | It should be able to stand on the desk firmly
-Easy to charge | runs on battery
-easily placed on desk | Toy should have speed limit for movemenet
-moves forward and backward | Toy should stop the motor after the movement is completed
-oscillates its hand and dome in 180degree | Display a visual starting indication using LED
-rotates its body 360 degree | Should be able to balance its body
-easy for user to operate | Should perform repeated movement cycle
-
-<!--EndFragment-->
-</body>
-</html>
   |   |   |  
 
 
