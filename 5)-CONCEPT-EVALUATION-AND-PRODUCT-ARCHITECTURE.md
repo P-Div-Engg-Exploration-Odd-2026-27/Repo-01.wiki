@@ -404,8 +404,6 @@ Cost | 0 | both the datum and design 4   costs same
 
 # 📌 5.2 SELECTED DESIGN
 
-<img width="1367" height="1600" alt="image" src="https://github.com/user-attachments/assets/e9849882-8e33-4879-9bdf-cf8415e26285" />
-
 
 
 
