@@ -180,13 +180,21 @@ td
 Activity 1 |   |  
 TEAM-1 | Functions from User Perspective | Functions from Designer   perspective |  
 1 | Runs on battery | Interaction due to sensor |  
-2 |  Easy to start and stop | Movement of the bot   forward,backward and in 360 degree |  
-3 |
+2 |  Easy to start and stop | toy should move forward& backward, rotates its body in 360 degree |  
+3 |Indication that the toy has started | Oscillate its hand and dome in 180 degree
+4 |hold the battery securely | It should be able to stand on the desk firmly
+5 |Easy to charge | runs on battery
+6 |  moves forward and backward | Toy should have speed limit for movement
+7 |  oscillate its hand and dome in 180 degree | Toy should stop the motor after movement is completed
+8 | rotates its body 360 degree | display a visual starting indication using LED
+ 9 |easy for user to operate |should perform repeated movement cycle
+10 |easily placed on desk | toy should perform oscillation of hand and dome together
+ 11 |detects  obstacles |  balance its body
 
 <html>
 <body>
 
-  |   |   |  
+   
 
 
 
