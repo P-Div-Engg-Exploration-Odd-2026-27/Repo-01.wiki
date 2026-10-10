@@ -188,8 +188,8 @@ TEAM-1 | Functions from User Perspective | Functions from Designer   perspective
 7 |  oscillate its hand and dome in 180 degree | Toy should stop the motor after movement is completed
 8 | rotates its body 360 degree | display a visual starting indication using LED
  9 |easy for user to operate |should perform repeated movement cycle
-10 |easily placed on desk | toy should perform oscillation of hand and dome together
- 11 |detects  obstacles |  balance its body
+10 |easily placed on desk | balance its body 
+ 11 |detects  obstacles |  
 
 <html>
 <body>
