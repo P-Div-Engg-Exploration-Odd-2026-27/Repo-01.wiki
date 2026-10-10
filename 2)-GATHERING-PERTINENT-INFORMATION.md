@@ -1,10 +1,6 @@
-# 📌 GESTURE OF TOY
+# 📌 FUNCTIONS OF TOY
 
-The Gesture Robot is a compact cylindrical desktop toy designed for interactive human–robot interaction. The robot detects human motion using a motion sensor and responds through coordinated movements of its arms and body. It is equipped with four wheels that allow it to move forward, backward, and rotate 360° in place. When human motion is detected around the robot, it activates its programmed response, including arm movement and body/head movement, creating a simple gesture-based interaction. The cylindrical body provides a compact and stable structure suitable for use on a desktop. The robot combines sensors, motors, a servo mechanism, a motor driver, and a microcontroller to achieve responsive movement and interaction.
-
-# 📌 FUNCTIONS  OF TOY
-
-The desktop toy robot is designed to detect human motion and respond through programmed movements. It can move forward and backward and rotate 360 degrees using its four-wheel drive system. When human motion is detected around the robot, it activates its interactive functions, including arm movement and body/head movement. Its cylindrical body provides a compact and stable structure for desktop operation. A microcontroller coordinates the motion sensor, motors, servo mechanism, and motor driver to ensure synchronized movement. The robot provides a simple and engaging human–robot interaction experience through motion detection and responsive gestures.
+The Gesture Robot is a compact cylindrical desktop toy designed for human–robot interaction. The robot detects human motion using a motion sensor and responds through coordinated movements of its arms and body. It is equipped with four wheels that allow it to move forward, backward, and rotate 360° in place. When human motion is detected around the robot, it activates its programmed response, including arm movement and body/head movement. The cylindrical body provides stable structure suitable for use on a desktop. The robot combines sensors, motors, a dc mechanism, a motor driver, and a microcontroller to achieve responsive movement and interaction.
 
 # 📌 APPLICATION OF TOY
 
