@@ -298,7 +298,7 @@ td
 
 </html>
 
-# 📌 3.4 IDENTIFIYING OBJRCTIVES
+# 📌 3.4 IDENTIFIYING OBJECTIVES
 <html xmlns:v="urn:schemas-microsoft-com:vml"
 xmlns:o="urn:schemas-microsoft-com:office:office"
 xmlns:x="urn:schemas-microsoft-com:office:excel"
