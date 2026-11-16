@@ -1,10 +1,10 @@
 # 📌 6.1 3D MODELLING
-<img width="1165" height="578" alt="image" src="https://github.com/user-attachments/assets/f7e8ef5e-38bb-4b6c-b293-151e538e44bc" />
-  
-<img width="822" height="431" alt="image" src="https://github.com/user-attachments/assets/1d45329f-d632-4d6b-b073-ac020fc47763" />
 
-<img width="587" height="482" alt="image" src="https://github.com/user-attachments/assets/6611d706-680a-46cf-b917-1fb33a5a00aa" />
+<img width="1163" height="741" alt="image" src="https://github.com/user-attachments/assets/372b723e-4840-4be1-9c23-6aaea2949563" />
 
+<img width="423" height="362" alt="image" src="https://github.com/user-attachments/assets/f9e31919-acbc-426e-9b06-f4cc809f6139" />
+
+<img width="822" height="431" alt="image" src="https://github.com/user-attachments/assets/7e413789-730c-4b38-b94f-99613e0f5256" />
 
 
 # 📌 6.2 CIRCUIT DIAGRAM 
