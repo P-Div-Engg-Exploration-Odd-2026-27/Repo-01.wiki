@@ -1,4 +1,9 @@
 # 📌 6.1 3D MODELLING
+<img width="1165" height="578" alt="image" src="https://github.com/user-attachments/assets/f7e8ef5e-38bb-4b6c-b293-151e538e44bc" />
+  
+<img width="822" height="431" alt="image" src="https://github.com/user-attachments/assets/1d45329f-d632-4d6b-b073-ac020fc47763" />
+
+
 # 📌 6.2 CIRCUIT DIAGRAM 
  
 <img width="714" height="449" alt="image" src="https://github.com/user-attachments/assets/b8607bac-d794-4135-94e3-ea8dff81d5df" />
