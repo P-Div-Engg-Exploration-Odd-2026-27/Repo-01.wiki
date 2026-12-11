@@ -205,7 +205,8 @@ TEAM-1 | Functions from User Perspective | Functions from Designer   perspective
 
 # 📌  4.2 FUNCTION TREE
 
-<img width="737" height="442" alt="image" src="https://github.com/user-attachments/assets/c68529e6-ce69-4a18-9989-5898a968da72" />
+<img width="1280" height="585" alt="WhatsApp Image 2026-12-11 at 11 27 11 PM" src="https://github.com/user-attachments/assets/63c83d3b-10b3-4504-a99b-3d41a0eecb88" />
+
 
 
 # 📌 MORPHOLOGICAL CHART
