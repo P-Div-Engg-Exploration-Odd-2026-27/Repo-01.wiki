@@ -567,8 +567,8 @@ td
 <body link="#467886" vlink="#96607D">
 
 
-  | Interaction Details(subsystem-1) |    
-  |-- | -- | -- | --  
+  | Interaction Details(subsystem-1) |   |  |  
+  -- | -- | -- | --  
   | oscillates its  arms and domb simultaneously |   |  
   | moves forward and backward with opposes obstacles |   |  
   |   |   |  
