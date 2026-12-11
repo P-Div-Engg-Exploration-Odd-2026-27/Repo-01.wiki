@@ -1,6 +1,6 @@
 
 #  📌NEED STATEMENT
-The proposed desktop toy is designed to address this need by creating an interactive and responsive companion for users. The toy should be able to detect nearby human movement and respond through coordinated movements of its head, arms, and body. It should be capable of moving forward, backward, and rotating its body in 360 degree. The head and arms should also oscillates to make the toy appear more expressive and engaging.
+The proposed desktop toy is designed to address this need by creating an interactive and responsive companion for users. The toy should be able to detect nearby human movement and respond through coordinated movements of its head, arms. It should be capable of moving forward, backward. The head and arms should also oscillates to make the toy appear more expressive and engaging.
 
 # 📌 3.1 QUESTION AND ANSWER
 
@@ -278,16 +278,16 @@ td
 
   | Questions | Answers | Objective | Function | Constraint
 -- | -- | -- | -- | -- | --
-1 | what should the toy do ? | its cylindrical body should rotate, move forward &backward  |   | ******* |  
+1 | what should the toy do ? | it move forward &backward  |   | ******* |  
 2 | what kind of appearance should   the toy have ? | it should look attractive and   modern |*****   |   | 
 3 | what should be the size of the   toy | it should of 20 cm height and 10   cm width |   |   | ******
 4 | how much should the toy cost ? | it should be low cost /affordable  | *****  |   | 
-5 | what is the indication that the   toy has started ? | by oscillating dome, hand or LED |   | ******* |  
+5 | what is the indication that the   toy has started ? | by glowing LEDs |   | ******* |  
 6 | where do you want to keep the   toy ? | we will keep toy on desk\table(1m * 1m) |   |   | ******
 7 | how long the toy has to interact   with person? | it should interact upto 60sec |   |   | ******
 8 | how long the battery has to run   ? | it should run atleast one hour   after full charge |   |   | *******
 9 | what should be weight of the toy   ? | it should be lightweight| ******* |   |  
-10 | what is the shape of the toy ? | it should be cyclinderical in shape(20cm *10cm *5cm) |   |   | *******
+10 | what is the shape of the toy ? | it should be cyclinderical in shape(20cm *10cm *10cm) |   |   | *******
 11 | how is the toy charged ? | by rechargable battery |   |   | ******
 12 | Does arms and dome  can move ? | Yes arms and dome should oscillate in 180 degees |   | ****** |  
 13 | how should the toy detect human   motion? | By using the IR sensors |   | ******* |  
@@ -563,7 +563,7 @@ Sr. No. | Identified   Constraint
 2 | Toy   must occupy limited desk space approximately 1m length and 1m width.
 3 | It should interact with person upto 60sec.
 4 |it should run at least one hour after full charge.
-5 |it should be cyclinderical in shape (20cm* 10cm *5cm).
+5 |it should be cyclinderical in shape (20cm* 10cm *10cm).
 6 |it should do 2 activities at a time.
 
 
@@ -575,7 +575,7 @@ Sr. No. | Identified   Constraint
 
 # 📌 PROBLEM DEFINITION VERSION 1.2
 
-Design a desktop toy , which is compact in size(20cm*10cm),which is attractive and modern ,it should be low cost or affordable. And its Overall   dimensions should not exceed approximately 20 cm × 10 cm, Toy  must occupy limited desk space approximately 1m length and 1m width, interact with person upto 60sec,run at least one hour after full charge and it is cyclinderical in shape (20cm * 10cm *5cm) and should do 2 activities at a time.
+Design a desktop toy , which is compact in size(20cm*10cm),which is attractive and modern ,it should be low cost or affordable. And its Overall   dimensions should not exceed approximately 30 cm × 10 cm, Toy  must occupy limited desk space approximately 1m length and 1m width, interact with person upto 60sec,run at least one hour after full charge and it is cyclinderical in shape (20cm * 10cm *10cm) and should do 2 activities at a time.
 
 # 📌 ESTABLISH FUNCTIONS
 
@@ -674,9 +674,8 @@ Sr. No. | Established   Function
 1 | it should move forward& backward.
 2 | it should give started indication.
 3 | it should detect the obstacles.
-4 | rotate its cylindrical body at 360 degree.
-5 | oscillate its hands and dome.
-6 | produce a sound.
+4 | oscillate its hands and dome.
+
 
 
 
@@ -685,7 +684,7 @@ Sr. No. | Established   Function
 </html>
 
 # 📌 PROBLEM DEFINITION VERSION 1.3
-   Design a desktop toy , which is compact in size(20cm*10cm),which is attractive and modern ,it should be low cost or affordable. And its Overall   dimensions should not exceed approximately 20 cm × 10 cm, Toy  must occupy limited desk space approximately 1m length and 1m width, interact with person upto 60sec,run at least one hour after full charge and it is cyclinderical in shape (20cm* 10cm *5cm) and should do 2 activities at a time.it should move forward& backward, give started indication and detect the obstacles,rotate its cylindrical body at 360 degree, oscillate its hands and dome with 180 degree, produce a sound.
+   Design a desktop toy , which is compact in size(20cm*10cm),which is attractive and modern ,it should be low cost or affordable. And its Overall   dimensions should not exceed approximately 20 cm × 10 cm, Toy  must occupy limited desk space approximately 1m length and 1m width, interact with person upto 60sec,run at least one hour after full charge and it is cyclinderical in shape (20cm* 10cm *10cm) and should do 2 activities at a time.it should move forward& backward, give started indication and detect the obstacles, oscillate its hands and dome with 180 degree.
  
 
 
