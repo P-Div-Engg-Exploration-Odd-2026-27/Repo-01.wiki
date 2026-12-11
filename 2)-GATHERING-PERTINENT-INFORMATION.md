@@ -1,6 +1,6 @@
 # 📌 FUNCTIONS OF TOY
 
-The Gesture Robot is a compact cylindrical desktop toy designed for human–robot interaction. The robot detects human motion using a motion sensor and responds through coordinated movements of its arms and body. It is equipped with four wheels that allow it to move forward, backward, and rotate 360° in place. When human motion is detected around the robot, it activates its programmed response, including arm movement and body/head movement. The cylindrical body provides stable structure suitable for use on a desktop. The robot combines sensors, motors, a dc mechanism, a motor driver, and a microcontroller to achieve responsive movement and interaction.
+The Gesture Robot is a compact cylindrical desktop toy designed for human–robot interaction. The robot detects human motion using a motion sensor and responds through coordinated movements of its arms and body. It is equipped with two wheels that allow it to move forward, backward . When human motion is detected around the robot, it activates its programmed response, including arm movement and body/head movement. The cylindrical body provides stable structure suitable for use on a desktop. The robot combines sensors, motors, a crank rocker mechanism, a motor driver, and a microcontroller to achieve responsive movement and interaction.
 
 # 📌 APPLICATION OF TOY
 
@@ -14,7 +14,7 @@ Applications
 
 4] Science Exhibitions: Can be presented as an interactive robotics project.
 
-5] Robotics Projects: Demonstrates forward, backward, and 360° rotational movement.
+5] Robotics Projects: Demonstrates forward, backward.
 
 6] Entertainment: Can be used as an engaging desktop companion.
 
