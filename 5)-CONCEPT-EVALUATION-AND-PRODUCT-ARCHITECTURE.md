@@ -410,12 +410,14 @@ Cost | 0 | both the datum and design 4   costs same
 # 📌 5.3 PRODUCT ARCHITECTURE
 
 ACTIVITY 2.1 : FUNCTION CLUSTERING
-<img width="660" height="431" alt="image" src="https://github.com/user-attachments/assets/76a127eb-76d3-4342-bbe3-3fb8c2aaa453" />
+<img width="1280" height="585" alt="WhatsApp Image 2026-12-11 at 11 27 11 PM" src="https://github.com/user-attachments/assets/0368dbcc-0301-40fd-8bb6-b6bb34d0d646" />
+
 
 
 
 # 📌 5.4 FUNCTION CLUSTERING
-<img width="660" height="431" alt="image" src="https://github.com/user-attachments/assets/fae41208-6421-4b23-9933-89dc32c08009" />
+<img width="1280" height="585" alt="WhatsApp Image 2026-12-11 at 11 27 11 PM" src="https://github.com/user-attachments/assets/d0f97b48-805c-4310-a093-b430ac9fe6ee" />
+
 
 
 # 📌 5.5 INTERACTION BETWEEN SUBSYSTEM
@@ -566,21 +568,20 @@ td
 
 
   | Interaction Details(subsystem-1) |   |  
--- | -- | -- | --
-  | rotation of the cyclindrical   body by 360(degree) |   |  
-  | cyclindricl body   rotates with arms and domb simultaneously |   |  
-  | moves forward and backward with   opposes obstacles |   |  
+-- | -- | -- | --  
+  | oscillates its  arms and domb simultaneously |   |  
+  | moves forward and backward with opposes obstacles |   |  
   |   |   |  
   |   |   |  
   | Interaction Details(subsystem-2) |   |  
   | domb(head) rotates in   180(degree) |   |  
-  | arms of the bot moves up and   down simultaneously |   |  
+  | arms of the bot moves up and down simultaneously |   |  
   | both domb and arms perform   motion simultaneously |   |  
   |   |   |  
   | Interaction Details(subsystem-3) |   |  
   | when human motion is felt then   LED starts to blink |   |  
-  | ultrasonic sensors   senses the human motion and and rotates the body |   |  
-  | LED light is   displayed on the domb when the human motion is felt |   |  
+  | IR sensors   senses the human motion and LED will glow |   |  
+  | LED light is   displayed on the dome when the human motion is felt |   |  
 
 
 
