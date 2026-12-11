@@ -9,7 +9,8 @@
 
 # 📌 6.2 CIRCUIT DIAGRAM 
  
-<img width="714" height="449" alt="image" src="https://github.com/user-attachments/assets/b8607bac-d794-4135-94e3-ea8dff81d5df" />
+<img width="1024" height="576" alt="WhatsApp Image 2026-12-11 at 10 35 37 PM" src="https://github.com/user-attachments/assets/75166c6b-a170-4f31-b493-b2fc5942901f" />
+
 
 # 📌 6.3 FLOW CHART
  
