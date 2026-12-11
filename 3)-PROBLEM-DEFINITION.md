@@ -559,7 +559,7 @@ td
 
 Sr. No. | Identified   Constraint
 -- | --
-1 | Overall   dimensions should not exceed approximately 20 cm × 10 cm.
+1 | Overall   dimensions should not exceed approximately 30 cm × 10 cm.
 2 | Toy   must occupy limited desk space approximately 1m length and 1m width.
 3 | It should interact with person upto 60sec.
 4 |it should run at least one hour after full charge.
