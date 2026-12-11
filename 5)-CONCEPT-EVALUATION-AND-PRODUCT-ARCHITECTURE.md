@@ -566,6 +566,7 @@ td
 </head>
 
 <body link="#0563C1" vlink="#954F72">
+
   | Interaction Details(subsystem-1) |   |  |  
   -- | -- | -- | --  
   | oscillates its  arms and domb simultaneously |   |  
@@ -581,8 +582,6 @@ td
   | when human motion is felt then   LED starts to blink |   |  
   | IR sensors   senses the human motion and LED will glow |   |  
   | LED light is   displayed on the dome when the human motion is felt |   |  
-
-
 
 </body>
 
